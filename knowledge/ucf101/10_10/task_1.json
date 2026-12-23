@@ -1,0 +1,45 @@
+{
+  "entity": [
+    "physical_activity"
+  ],
+  "physical_activity": [
+    "sport",
+    "sport_technique",
+    "exercise",
+    "locomotor_movement",
+    "Salsa Spin",
+    "Playing Tabla",
+    "Head Massage",
+    "Drumming"
+  ],
+  "sport": [
+    "Ice Dancing",
+    "Throw Discus",
+    "Parallel Bars",
+    "Shotput",
+    "Horse Race",
+    "Skiing",
+    "Pommel Horse"
+  ],
+  "sport_technique": [
+    "Table Tennis Shot",
+    "Basketball Dunk",
+    "Nunchucks",
+    "Soccer Penalty",
+    "Cricket Shot"
+  ],
+  "exercise": [
+    "weightlifting_exercise",
+    "bodyweight_exercise",
+    "Tai Chi"
+  ],
+  "weightlifting_exercise": [
+    "Bench Press"
+  ],
+  "bodyweight_exercise": [
+    "Rope Climbing"
+  ],
+  "locomotor_movement": [
+    "Baby Crawling"
+  ]
+}

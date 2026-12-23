@@ -1,0 +1,29 @@
+{
+  "entity": [
+    "physical_activity"
+  ],
+  "physical_activity": [
+    "sport",
+    "sport_technique",
+    "exercise",
+    "Salsa Spin",
+    "Playing Tabla"
+  ],
+  "sport": [
+    "Parallel Bars",
+    "Shotput",
+    "Pommel Horse"
+  ],
+  "sport_technique": [
+    "Basketball Dunk",
+    "Soccer Penalty",
+    "Cricket Shot"
+  ],
+  "exercise": [
+    "bodyweight_exercise",
+    "Tai Chi"
+  ],
+  "bodyweight_exercise": [
+    "Rope Climbing"
+  ]
+}

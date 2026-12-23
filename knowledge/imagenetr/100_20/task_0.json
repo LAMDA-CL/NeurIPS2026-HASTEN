@@ -1,0 +1,224 @@
+{
+  "entity": [
+    "organism",
+    "artifact"
+  ],
+  "organism": [
+    "animal",
+    "plant"
+  ],
+  "animal": [
+    "mammal",
+    "bird",
+    "reptile",
+    "amphibian",
+    "fish",
+    "arthropod",
+    "cnidarian",
+    "mollusk"
+  ],
+  "mammal": [
+    "primate",
+    "carnivoran",
+    "rodent",
+    "ungulate",
+    "marine_mammal",
+    "koala"
+  ],
+  "primate": [
+    "baboon",
+    "human",
+    "orangutan",
+    "gorilla",
+    "gibbon"
+  ],
+  "human": [
+    "baseball_player"
+  ],
+  "carnivoran": [
+    "feline",
+    "canid",
+    "skunk",
+    "hyena",
+    "meerkat",
+    "polar_bear"
+  ],
+  "feline": [
+    "tabby_cat"
+  ],
+  "canid": [
+    "dog"
+  ],
+  "dog": [
+    "dog_breed"
+  ],
+  "dog_breed": [
+    "bloodhound",
+    "border_collie",
+    "french_bulldog",
+    "labrador_retriever",
+    "afghan_hound",
+    "collie",
+    "dalmatian",
+    "pembroke_welsh_corgi",
+    "german_shepherd_dog",
+    "scottish_terrier",
+    "golden_retriever",
+    "pomeranian",
+    "rottweiler",
+    "italian_greyhound",
+    "standard_poodle",
+    "chow_chow",
+    "beagle"
+  ],
+  "rodent": [
+    "guinea_pig",
+    "porcupine",
+    "fox_squirrel"
+  ],
+  "ungulate": [
+    "bison",
+    "hippopotamus",
+    "gazelle",
+    "llama"
+  ],
+  "marine_mammal": [
+    "grey_whale",
+    "killer_whale"
+  ],
+  "bird": [
+    "duck",
+    "goldfinch",
+    "bald_eagle",
+    "hen",
+    "american_egret",
+    "vulture",
+    "peacock"
+  ],
+  "reptile": [
+    "cobra"
+  ],
+  "amphibian": [
+    "newt",
+    "tree_frog",
+    "axolotl"
+  ],
+  "fish": [
+    "goldfish",
+    "hammerhead",
+    "stingray",
+    "eel",
+    "great_white_shark"
+  ],
+  "arthropod": [
+    "insect",
+    "arachnid"
+  ],
+  "insect": [
+    "monarch_butterfly",
+    "cockroach",
+    "dragonfly",
+    "ladybug"
+  ],
+  "arachnid": [
+    "scorpion",
+    "tarantula"
+  ],
+  "cnidarian": [
+    "jellyfish"
+  ],
+  "mollusk": [
+    "snail"
+  ],
+  "plant": [
+    "fruit",
+    "vegetable"
+  ],
+  "fruit": [
+    "banana",
+    "pomegranate",
+    "Granny_Smith",
+    "lemon",
+    "acorn",
+    "pineapple",
+    "strawberry"
+  ],
+  "vegetable": [
+    "broccoli"
+  ],
+  "artifact": [
+    "tool_or_implement",
+    "vehicle",
+    "building_or_structure",
+    "container",
+    "musical_instrument",
+    "clothing_or_accessory",
+    "protective_gear",
+    "sports_equipment",
+    "optical_device",
+    "weapon",
+    "recreational_device",
+    "food_item"
+  ],
+  "tool_or_implement": [
+    "hatchet",
+    "hammer",
+    "lawn_mower"
+  ],
+  "vehicle": [
+    "land_vehicle",
+    "watercraft",
+    "military_aircraft"
+  ],
+  "land_vehicle": [
+    "fire_engine",
+    "tank",
+    "tractor"
+  ],
+  "watercraft": [
+    "submarine"
+  ],
+  "building_or_structure": [
+    "barn"
+  ],
+  "container": [
+    "vase",
+    "bathtub",
+    "bucket"
+  ],
+  "musical_instrument": [
+    "trombone",
+    "flute",
+    "electric_guitar",
+    "violin",
+    "accordion",
+    "saxophone",
+    "harmonica"
+  ],
+  "clothing_or_accessory": [
+    "cowboy_hat",
+    "lab_coat"
+  ],
+  "protective_gear": [
+    "parachute"
+  ],
+  "sports_equipment": [
+    "tennis_ball",
+    "basketball"
+  ],
+  "optical_device": [
+    "binoculars"
+  ],
+  "weapon": [
+    "missile"
+  ],
+  "recreational_device": [
+    "carousel"
+  ],
+  "food_item": [
+    "burrito",
+    "bagel",
+    "cheeseburger",
+    "hotdog"
+  ]
+}

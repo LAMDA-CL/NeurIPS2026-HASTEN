@@ -1,0 +1,39 @@
+{
+  "entity": [
+    "bird"
+  ],
+  "bird": [
+    "warbler",
+    "swallow",
+    "woodpecker",
+    "Western Wood Pewee",
+    "Cardinal",
+    "Long tailed Jaeger",
+    "Rusty Blackbird",
+    "Brown Creeper",
+    "Pied billed Grebe",
+    "pelican",
+    "Rufous Hummingbird",
+    "Yellow bellied Flycatcher",
+    "Red winged Blackbird",
+    "Shiny Cowbird"
+  ],
+  "warbler": [
+    "Louisiana Waterthrush",
+    "Magnolia Warbler",
+    "Black throated Blue Warbler",
+    "Prairie Warbler",
+    "Nashville Warbler"
+  ],
+  "swallow": [
+    "Cliff Swallow"
+  ],
+  "woodpecker": [
+    "Downy Woodpecker",
+    "Pileated Woodpecker",
+    "Red bellied Woodpecker"
+  ],
+  "pelican": [
+    "Brown Pelican"
+  ]
+}

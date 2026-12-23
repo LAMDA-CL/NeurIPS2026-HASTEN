@@ -1,0 +1,156 @@
+{
+  "entity": [
+    "organism",
+    "artifact",
+    "natural_feature"
+  ],
+  "organism": [
+    "animal",
+    "plant"
+  ],
+  "animal": [
+    "mammal",
+    "reptile",
+    "fish",
+    "insect",
+    "arachnid",
+    "crustacean",
+    "mollusk",
+    "worm"
+  ],
+  "mammal": [
+    "lion",
+    "fox",
+    "chimpanzee",
+    "bear",
+    "camel",
+    "mouse",
+    "elephant",
+    "otter",
+    "shrew",
+    "human",
+    "raccoon",
+    "tiger",
+    "possum",
+    "seal",
+    "squirrel",
+    "dolphin",
+    "rabbit",
+    "kangaroo",
+    "wolf",
+    "whale",
+    "cattle",
+    "leopard"
+  ],
+  "human": [
+    "man",
+    "woman",
+    "girl",
+    "boy",
+    "baby"
+  ],
+  "reptile": [
+    "crocodile",
+    "snake",
+    "lizard"
+  ],
+  "fish": [
+    "aquarium fish",
+    "trout"
+  ],
+  "insect": [
+    "butterfly",
+    "cockroach",
+    "bee",
+    "caterpillar"
+  ],
+  "arachnid": [
+    "spider"
+  ],
+  "crustacean": [
+    "lobster",
+    "crab"
+  ],
+  "mollusk": [
+    "snail"
+  ],
+  "plant": [
+    "tree",
+    "flowering_plant"
+  ],
+  "tree": [
+    "pine tree",
+    "palm tree",
+    "maple tree",
+    "oak tree",
+    "willow tree"
+  ],
+  "flowering_plant": [
+    "tulip",
+    "orchid",
+    "rose",
+    "sunflower",
+    "apple",
+    "sweet pepper",
+    "orange"
+  ],
+  "natural_feature": [
+    "cloud",
+    "plain",
+    "sea"
+  ],
+  "artifact": [
+    "vehicle",
+    "furniture",
+    "tableware",
+    "container",
+    "building",
+    "infrastructure",
+    "device"
+  ],
+  "vehicle": [
+    "tractor",
+    "bicycle",
+    "bus",
+    "train",
+    "streetcar",
+    "pickup truck",
+    "tank"
+  ],
+  "furniture": [
+    "chair",
+    "table",
+    "wardrobe",
+    "couch"
+  ],
+  "tableware": [
+    "bowl",
+    "cup"
+  ],
+  "container": [
+    "can",
+    "bottle"
+  ],
+  "building": [
+    "skyscraper",
+    "house",
+    "castle"
+  ],
+  "infrastructure": [
+    "bridge",
+    "road"
+  ],
+  "device": [
+    "electronic_device",
+    "timekeeping_device",
+    "lamp",
+    "lawn mower"
+  ],
+  "electronic_device": [
+    "telephone",
+    "television"
+  ],
+  "timekeeping_device": [
+    "clock"
+  ]
+}

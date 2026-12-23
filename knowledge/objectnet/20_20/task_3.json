@@ -1,0 +1,147 @@
+{
+  "entity": [
+    "physical_object"
+  ],
+  "physical_object": [
+    "material",
+    "substance",
+    "biological_item",
+    "tool",
+    "container",
+    "clothing",
+    "hardware",
+    "kitchenware",
+    "household_item",
+    "eating_utensil"
+  ],
+  "material": [
+    "cork"
+  ],
+  "substance": [
+    "ice"
+  ],
+  "biological_item": [
+    "food",
+    "leaf"
+  ],
+  "food": [
+    "egg",
+    "coffee beans",
+    "chocolate",
+    "banana",
+    "orange"
+  ],
+  "tool": [
+    "kitchen_tool",
+    "personal_care_tool",
+    "pencil",
+    "baseball bat",
+    "eraser white board",
+    "drill",
+    "paintbrush",
+    "plunger"
+  ],
+  "kitchen_tool": [
+    "can opener",
+    "peeler"
+  ],
+  "personal_care_tool": [
+    "nail clippers",
+    "deodorant",
+    "makeup brush"
+  ],
+  "container": [
+    "bag",
+    "drinkware",
+    "paint can",
+    "basket",
+    "floss container",
+    "contact lens case",
+    "bottle cap",
+    "pill bottle",
+    "binder closed"
+  ],
+  "bag": [
+    "backpack",
+    "briefcase"
+  ],
+  "drinkware": [
+    "plastic cup",
+    "pitcher"
+  ],
+  "clothing": [
+    "upper_body_clothing",
+    "legwear",
+    "clothing_accessory",
+    "dress",
+    "bathrobe"
+  ],
+  "upper_body_clothing": [
+    "blouse"
+  ],
+  "legwear": [
+    "boots"
+  ],
+  "clothing_accessory": [
+    "oven mitts",
+    "hairclip",
+    "eyeglasses",
+    "bracelet",
+    "brooch",
+    "hat"
+  ],
+  "hardware": [
+    "extension cable",
+    "battery",
+    "padlock",
+    "cellphone charger",
+    "lighter",
+    "bike pump"
+  ],
+  "kitchenware": [
+    "baking sheet",
+    "frying pan",
+    "coffee machine",
+    "microwave",
+    "paper plates",
+    "mixing salad bowl"
+  ],
+  "household_item": [
+    "lighting_device",
+    "laundry_item",
+    "figurine or statue",
+    "laptop open",
+    "notebook",
+    "air freshener",
+    "keyboard",
+    "bicycle",
+    "dvd player",
+    "chair",
+    "drawer open",
+    "alarm clock",
+    "fan",
+    "notepad",
+    "photograph printed",
+    "playing cards",
+    "calendar",
+    "pillow",
+    "bookend"
+  ],
+  "lighting_device": [
+    "light bulb",
+    "flashlight",
+    "candle"
+  ],
+  "laundry_item": [
+    "drying rack for clothes",
+    "clothes hanger",
+    "hand towel or rag",
+    "clothes hamper",
+    "bed sheet"
+  ],
+  "eating_utensil": [
+    "chopstick",
+    "drinking straw",
+    "fork"
+  ]
+}

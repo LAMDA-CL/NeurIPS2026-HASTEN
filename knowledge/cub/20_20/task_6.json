@@ -1,0 +1,198 @@
+{
+  "entity": [
+    "bird"
+  ],
+  "bird": [
+    "tern",
+    "warbler",
+    "wren",
+    "bunting",
+    "albatross",
+    "oriole",
+    "cormorant",
+    "ani",
+    "swallow",
+    "grosbeak",
+    "sparrow",
+    "jay",
+    "merganser",
+    "tanager",
+    "woodpecker",
+    "Frigatebird",
+    "Western Wood Pewee",
+    "Glaucous winged Gull",
+    "White necked Raven",
+    "Red legged Kittiwake",
+    "Western Grebe",
+    "Gadwall",
+    "Brown Thrasher",
+    "Parakeet Auklet",
+    "Horned Grebe",
+    "Bobolink",
+    "Great Grey Shrike",
+    "Gray Catbird",
+    "Chuck will Widow",
+    "Horned Lark",
+    "Cardinal",
+    "Green Violetear",
+    "Mockingbird",
+    "Scissor tailed Flycatcher",
+    "Long tailed Jaeger",
+    "Brewer Blackbird",
+    "Rusty Blackbird",
+    "Black capped Vireo",
+    "Ivory Gull",
+    "Brown Creeper",
+    "Pacific Loon",
+    "Gray Kingbird",
+    "Ruby throated Hummingbird",
+    "Loggerhead Shrike",
+    "Anna Hummingbird",
+    "Pigeon Guillemot",
+    "Western Meadowlark",
+    "American Pipit",
+    "Eared Grebe",
+    "Nighthawk",
+    "Pied billed Grebe",
+    "kingfisher",
+    "pelican",
+    "Heermann Gull",
+    "Slaty backed Gull",
+    "Geococcyx",
+    "Crested Auklet",
+    "Warbling Vireo",
+    "Yellow throated Vireo",
+    "Blue headed Vireo",
+    "Yellow headed Blackbird",
+    "Northern Fulmar",
+    "Whip poor Will",
+    "Clark Nutcracker",
+    "Black billed Cuckoo",
+    "Rufous Hummingbird",
+    "Yellow billed Cuckoo",
+    "California Gull",
+    "Ring billed Gull",
+    "Spotted Catbird",
+    "Western Gull",
+    "Yellow bellied Flycatcher",
+    "Red eyed Vireo",
+    "American Crow",
+    "Red winged Blackbird",
+    "Acadian Flycatcher",
+    "Common Raven",
+    "Green tailed Towhee",
+    "Shiny Cowbird",
+    "Pomarine Jaeger"
+  ],
+  "tern": [
+    "Elegant Tern",
+    "Black Tern",
+    "Caspian Tern",
+    "Common Tern"
+  ],
+  "warbler": [
+    "Prothonotary Warbler",
+    "Orange crowned Warbler",
+    "Louisiana Waterthrush",
+    "Ovenbird",
+    "Magnolia Warbler",
+    "American Redstart",
+    "Pine Warbler",
+    "Northern Waterthrush",
+    "Bay breasted Warbler",
+    "Palm Warbler",
+    "Golden winged Warbler",
+    "Hooded Warbler",
+    "Black throated Blue Warbler",
+    "Prairie Warbler",
+    "Mourning Warbler",
+    "Nashville Warbler",
+    "Tennessee Warbler",
+    "Worm eating Warbler",
+    "Common Yellowthroat",
+    "Yellow Warbler",
+    "Myrtle Warbler",
+    "Yellow breasted Chat"
+  ],
+  "wren": [
+    "Cactus Wren",
+    "Carolina Wren",
+    "Bewick Wren",
+    "Rock Wren"
+  ],
+  "bunting": [
+    "Lazuli Bunting",
+    "Painted Bunting",
+    "Indigo Bunting"
+  ],
+  "albatross": [
+    "Sooty Albatross",
+    "Black footed Albatross",
+    "Laysan Albatross"
+  ],
+  "oriole": [
+    "Baltimore Oriole",
+    "Scott Oriole",
+    "Orchard Oriole"
+  ],
+  "cormorant": [
+    "Red faced Cormorant"
+  ],
+  "ani": [
+    "Groove billed Ani"
+  ],
+  "swallow": [
+    "Tree Swallow",
+    "Barn Swallow",
+    "Cliff Swallow",
+    "Bank Swallow"
+  ],
+  "grosbeak": [
+    "Pine Grosbeak",
+    "Evening Grosbeak",
+    "Rose breasted Grosbeak"
+  ],
+  "sparrow": [
+    "Henslow Sparrow",
+    "White crowned Sparrow",
+    "Baird Sparrow",
+    "Tree Sparrow",
+    "Nelson Sharp tailed Sparrow",
+    "Fox Sparrow",
+    "Savannah Sparrow",
+    "Black throated Sparrow",
+    "Clay colored Sparrow",
+    "House Sparrow",
+    "Field Sparrow"
+  ],
+  "jay": [
+    "Blue Jay",
+    "Green Jay"
+  ],
+  "merganser": [
+    "Hooded Merganser",
+    "Red breasted Merganser"
+  ],
+  "tanager": [
+    "Scarlet Tanager"
+  ],
+  "woodpecker": [
+    "Downy Woodpecker",
+    "American Three toed Woodpecker",
+    "Northern Flicker",
+    "Pileated Woodpecker",
+    "Red cockaded Woodpecker",
+    "Red headed Woodpecker",
+    "Red bellied Woodpecker"
+  ],
+  "kingfisher": [
+    "Green Kingfisher",
+    "Pied Kingfisher",
+    "Ringed Kingfisher",
+    "Belted Kingfisher"
+  ],
+  "pelican": [
+    "White Pelican",
+    "Brown Pelican"
+  ]
+}

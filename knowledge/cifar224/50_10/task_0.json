@@ -1,0 +1,117 @@
+{
+  "entity": [
+    "organism",
+    "artifact",
+    "natural_feature"
+  ],
+  "organism": [
+    "animal",
+    "plant"
+  ],
+  "animal": [
+    "mammal",
+    "reptile",
+    "fish",
+    "insect",
+    "arachnid",
+    "crustacean",
+    "mollusk"
+  ],
+  "mammal": [
+    "lion",
+    "bear",
+    "camel",
+    "mouse",
+    "elephant",
+    "otter",
+    "shrew",
+    "seal",
+    "squirrel",
+    "rabbit",
+    "kangaroo",
+    "cattle"
+  ],
+  "reptile": [
+    "snake",
+    "lizard"
+  ],
+  "fish": [
+    "aquarium fish",
+    "trout"
+  ],
+  "insect": [
+    "bee"
+  ],
+  "arachnid": [
+    "spider"
+  ],
+  "crustacean": [
+    "lobster",
+    "crab"
+  ],
+  "mollusk": [
+    "snail"
+  ],
+  "plant": [
+    "tree",
+    "flowering_plant"
+  ],
+  "tree": [
+    "pine tree",
+    "palm tree",
+    "oak tree"
+  ],
+  "flowering_plant": [
+    "tulip",
+    "orchid",
+    "rose",
+    "sunflower",
+    "sweet pepper",
+    "orange"
+  ],
+  "natural_feature": [
+    "cloud",
+    "plain"
+  ],
+  "artifact": [
+    "vehicle",
+    "furniture",
+    "tableware",
+    "container",
+    "building",
+    "infrastructure",
+    "device"
+  ],
+  "vehicle": [
+    "tractor",
+    "bicycle",
+    "bus",
+    "train",
+    "streetcar",
+    "pickup truck",
+    "tank"
+  ],
+  "furniture": [
+    "chair",
+    "table"
+  ],
+  "tableware": [
+    "bowl",
+    "cup"
+  ],
+  "container": [
+    "can",
+    "bottle"
+  ],
+  "building": [
+    "skyscraper",
+    "castle"
+  ],
+  "infrastructure": [
+    "road"
+  ],
+  "device": [
+    "lamp",
+    "lawn mower"
+  ]
+}

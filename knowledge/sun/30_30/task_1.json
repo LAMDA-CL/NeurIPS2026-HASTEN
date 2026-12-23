@@ -1,0 +1,124 @@
+{
+  "entity": [
+    "natural_feature",
+    "human_made_place"
+  ],
+  "natural_feature": [
+    "landform",
+    "ecosystem",
+    "cryospheric_feature"
+  ],
+  "landform": [
+    "coastal_landscape",
+    "islet",
+    "mountain snowy"
+  ],
+  "ecosystem": [
+    "forest",
+    "marsh"
+  ],
+  "cryospheric_feature": [
+    "iceberg",
+    "crevasse"
+  ],
+  "human_made_place": [
+    "building_or_complex",
+    "interior_space",
+    "transportation_infrastructure",
+    "recreational_facility",
+    "commercial_area",
+    "waste_site",
+    "residential_district",
+    "barndoor"
+  ],
+  "building_or_complex": [
+    "planetarium",
+    "art school",
+    "conference center",
+    "booth_enclosure",
+    "christian_worship_building",
+    "abbey",
+    "courthouse",
+    "residential_dwelling",
+    "campus",
+    "apartment building",
+    "aquarium",
+    "castle",
+    "hangar",
+    "motel",
+    "cathedral",
+    "garage"
+  ],
+  "interior_space": [
+    "room",
+    "balcony"
+  ],
+  "room": [
+    "dorm room",
+    "dining room",
+    "parlor",
+    "galley",
+    "instructional_room",
+    "office_space",
+    "computer room",
+    "hospital room",
+    "control room",
+    "playroom",
+    "nursery",
+    "dinette",
+    "anechoic chamber",
+    "closet",
+    "apse"
+  ],
+  "transportation_infrastructure": [
+    "escalator",
+    "boardwalk",
+    "heliport",
+    "forest path"
+  ],
+  "recreational_facility": [
+    "sports_facility",
+    "jacuzzi",
+    "amusement park",
+    "hot tub",
+    "sandbox",
+    "skatepark",
+    "amphitheater",
+    "park"
+  ],
+  "sports_facility": [
+    "putting green",
+    "bowling alley",
+    "baseball field"
+  ],
+  "commercial_area": [
+    "restaurant patio",
+    "general store",
+    "bakery",
+    "bistro"
+  ],
+  "waste_site": [
+    "garbage dump"
+  ],
+  "booth_enclosure": [
+    "booth"
+  ],
+  "coastal_landscape": [
+    "beach"
+  ],
+  "residential_district": [
+    "medina"
+  ],
+  "instructional_room": [
+    "kindergarden classroom"
+  ],
+  "office_space": [
+    "home office"
+  ],
+  "residential_dwelling": [
+    "house"
+  ],
+  "christian_worship_building": [
+    "church"
+  ]
+}

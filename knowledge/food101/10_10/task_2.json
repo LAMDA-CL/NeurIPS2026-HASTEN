@@ -1,0 +1,43 @@
+{
+  "entity": [
+    "prepared_food"
+  ],
+  "prepared_food": [
+    "savory_dish",
+    "dessert"
+  ],
+  "savory_dish": [
+    "fried calamari",
+    "spring rolls",
+    "shrimp and grits",
+    "beef carpaccio",
+    "pork chop",
+    "huevos rancheros",
+    "grilled salmon",
+    "poutine",
+    "pad thai",
+    "peking duck",
+    "hot dog",
+    "pizza",
+    "spaghetti bolognese",
+    "baby back ribs",
+    "risotto",
+    "french fries",
+    "pulled pork sandwich",
+    "onion rings",
+    "mussels",
+    "fish and chips",
+    "croque madame",
+    "breakfast burrito",
+    "samosa",
+    "hamburger",
+    "chicken quesadilla",
+    "crab cakes"
+  ],
+  "dessert": [
+    "bread pudding",
+    "churros",
+    "ice cream",
+    "cheesecake"
+  ]
+}

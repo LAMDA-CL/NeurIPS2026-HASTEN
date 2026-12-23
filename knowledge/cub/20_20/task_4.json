@@ -1,0 +1,155 @@
+{
+  "entity": [
+    "bird"
+  ],
+  "bird": [
+    "tern",
+    "warbler",
+    "wren",
+    "bunting",
+    "albatross",
+    "oriole",
+    "cormorant",
+    "ani",
+    "swallow",
+    "grosbeak",
+    "sparrow",
+    "jay",
+    "merganser",
+    "woodpecker",
+    "Frigatebird",
+    "Western Wood Pewee",
+    "Glaucous winged Gull",
+    "White necked Raven",
+    "Western Grebe",
+    "Brown Thrasher",
+    "Parakeet Auklet",
+    "Bobolink",
+    "Cardinal",
+    "Scissor tailed Flycatcher",
+    "Long tailed Jaeger",
+    "Brewer Blackbird",
+    "Rusty Blackbird",
+    "Ivory Gull",
+    "Brown Creeper",
+    "Pacific Loon",
+    "Anna Hummingbird",
+    "Pigeon Guillemot",
+    "Western Meadowlark",
+    "American Pipit",
+    "Eared Grebe",
+    "Nighthawk",
+    "Pied billed Grebe",
+    "kingfisher",
+    "pelican",
+    "Slaty backed Gull",
+    "Geococcyx",
+    "Crested Auklet",
+    "Blue headed Vireo",
+    "Yellow headed Blackbird",
+    "Northern Fulmar",
+    "Whip poor Will",
+    "Clark Nutcracker",
+    "Rufous Hummingbird",
+    "Yellow billed Cuckoo",
+    "Spotted Catbird",
+    "Western Gull",
+    "Yellow bellied Flycatcher",
+    "Red eyed Vireo",
+    "American Crow",
+    "Red winged Blackbird",
+    "Acadian Flycatcher",
+    "Common Raven",
+    "Green tailed Towhee",
+    "Shiny Cowbird"
+  ],
+  "tern": [
+    "Elegant Tern",
+    "Black Tern",
+    "Caspian Tern"
+  ],
+  "warbler": [
+    "Orange crowned Warbler",
+    "Louisiana Waterthrush",
+    "Ovenbird",
+    "Magnolia Warbler",
+    "Pine Warbler",
+    "Palm Warbler",
+    "Black throated Blue Warbler",
+    "Prairie Warbler",
+    "Mourning Warbler",
+    "Nashville Warbler",
+    "Tennessee Warbler",
+    "Worm eating Warbler",
+    "Common Yellowthroat",
+    "Yellow Warbler",
+    "Myrtle Warbler",
+    "Yellow breasted Chat"
+  ],
+  "wren": [
+    "Carolina Wren",
+    "Bewick Wren",
+    "Rock Wren"
+  ],
+  "bunting": [
+    "Painted Bunting"
+  ],
+  "albatross": [
+    "Sooty Albatross",
+    "Black footed Albatross",
+    "Laysan Albatross"
+  ],
+  "oriole": [
+    "Baltimore Oriole",
+    "Scott Oriole"
+  ],
+  "cormorant": [
+    "Red faced Cormorant"
+  ],
+  "ani": [
+    "Groove billed Ani"
+  ],
+  "swallow": [
+    "Tree Swallow",
+    "Barn Swallow",
+    "Cliff Swallow",
+    "Bank Swallow"
+  ],
+  "grosbeak": [
+    "Pine Grosbeak",
+    "Evening Grosbeak",
+    "Rose breasted Grosbeak"
+  ],
+  "sparrow": [
+    "Henslow Sparrow",
+    "White crowned Sparrow",
+    "Baird Sparrow",
+    "Fox Sparrow",
+    "Savannah Sparrow",
+    "Clay colored Sparrow",
+    "Field Sparrow"
+  ],
+  "jay": [
+    "Blue Jay"
+  ],
+  "merganser": [
+    "Hooded Merganser"
+  ],
+  "woodpecker": [
+    "Downy Woodpecker",
+    "Northern Flicker",
+    "Pileated Woodpecker",
+    "Red cockaded Woodpecker",
+    "Red headed Woodpecker",
+    "Red bellied Woodpecker"
+  ],
+  "kingfisher": [
+    "Green Kingfisher",
+    "Pied Kingfisher",
+    "Belted Kingfisher"
+  ],
+  "pelican": [
+    "White Pelican",
+    "Brown Pelican"
+  ]
+}

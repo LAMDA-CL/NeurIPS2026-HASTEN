@@ -1,0 +1,178 @@
+{
+  "entity": [
+    "natural_feature",
+    "human_made_place",
+    "vehicle"
+  ],
+  "natural_feature": [
+    "landform",
+    "water_body",
+    "ecosystem",
+    "cryospheric_feature"
+  ],
+  "landform": [
+    "coastal_landscape",
+    "canyon",
+    "islet",
+    "mountain snowy"
+  ],
+  "water_body": [
+    "bayou"
+  ],
+  "ecosystem": [
+    "forest",
+    "marsh"
+  ],
+  "cryospheric_feature": [
+    "iceberg",
+    "crevasse"
+  ],
+  "human_made_place": [
+    "building_or_complex",
+    "interior_space",
+    "transportation_infrastructure",
+    "recreational_facility",
+    "commercial_area",
+    "industrial_facility",
+    "waste_site",
+    "excavation_site",
+    "agricultural_area",
+    "arch",
+    "residential_district",
+    "barndoor",
+    "bow window"
+  ],
+  "building_or_complex": [
+    "planetarium",
+    "art school",
+    "conference center",
+    "booth_enclosure",
+    "christian_worship_building",
+    "abbey",
+    "courthouse",
+    "residential_dwelling",
+    "campus",
+    "control tower",
+    "apartment building",
+    "aquarium",
+    "castle",
+    "hangar",
+    "motel",
+    "cathedral",
+    "garage"
+  ],
+  "interior_space": [
+    "room",
+    "atrium",
+    "control_cabin",
+    "balcony",
+    "car interior"
+  ],
+  "room": [
+    "dorm room",
+    "dining room",
+    "parlor",
+    "galley",
+    "locker room",
+    "instructional_room",
+    "office_space",
+    "computer room",
+    "hospital room",
+    "control room",
+    "jail cell",
+    "playroom",
+    "nursery",
+    "dinette",
+    "engine room",
+    "lobby",
+    "anechoic chamber",
+    "conference room",
+    "closet",
+    "apse"
+  ],
+  "transportation_infrastructure": [
+    "escalator",
+    "boardwalk",
+    "lock chamber",
+    "heliport",
+    "aqueduct",
+    "forest path"
+  ],
+  "recreational_facility": [
+    "sports_facility",
+    "ski resort",
+    "jacuzzi",
+    "amusement park",
+    "hot tub",
+    "sandbox",
+    "skatepark",
+    "amphitheater",
+    "park"
+  ],
+  "sports_facility": [
+    "basketball court",
+    "putting green",
+    "bowling alley",
+    "ski slope",
+    "racing_venue",
+    "gymnasium",
+    "golf course",
+    "baseball field"
+  ],
+  "commercial_area": [
+    "food court",
+    "restaurant patio",
+    "general store",
+    "bakery",
+    "bistro"
+  ],
+  "industrial_facility": [
+    "auto factory",
+    "brewery",
+    "oil refinery"
+  ],
+  "waste_site": [
+    "garbage dump"
+  ],
+  "excavation_site": [
+    "excavation"
+  ],
+  "vehicle": [
+    "watercraft"
+  ],
+  "watercraft": [
+    "raft"
+  ],
+  "agricultural_area": [
+    "orchard",
+    "corn field",
+    "field"
+  ],
+  "booth_enclosure": [
+    "booth"
+  ],
+  "coastal_landscape": [
+    "beach"
+  ],
+  "residential_district": [
+    "medina"
+  ],
+  "instructional_room": [
+    "kindergarden classroom"
+  ],
+  "office_space": [
+    "home office"
+  ],
+  "racing_venue": [
+    "raceway"
+  ],
+  "residential_dwelling": [
+    "house"
+  ],
+  "christian_worship_building": [
+    "church"
+  ],
+  "control_cabin": [
+    "pilothouse"
+  ]
+}

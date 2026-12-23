@@ -1,0 +1,38 @@
+{
+  "entity": [
+    "motor_vehicle"
+  ],
+  "motor_vehicle": [
+    "car",
+    "pickup_truck"
+  ],
+  "car": [
+    "coupe",
+    "suv",
+    "convertible",
+    "minivan"
+  ],
+  "pickup_truck": [
+    "crew_cab_pickup_truck"
+  ],
+  "suv": [
+    "Chevrolet Traverse SUV 2012",
+    "Chrysler Aspen SUV 2009",
+    "Dodge Durango SUV 2007"
+  ],
+  "coupe": [
+    "Aston Martin V8 Vantage Coupe 2012",
+    "Audi TT RS Coupe 2012",
+    "Chevrolet Monte Carlo Coupe 2007"
+  ],
+  "crew_cab_pickup_truck": [
+    "Chevrolet Silverado 1500 Hybrid Crew Cab 2012"
+  ],
+  "convertible": [
+    "Chevrolet Corvette Convertible 2012",
+    "Chrysler PT Cruiser Convertible 2008"
+  ],
+  "minivan": [
+    "Dodge Caravan Minivan 1997"
+  ]
+}

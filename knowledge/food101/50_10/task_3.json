@@ -1,0 +1,114 @@
+{
+  "entity": [
+    "dish"
+  ],
+  "dish": [
+    "appetizer",
+    "soup",
+    "salad",
+    "sandwich",
+    "main_course",
+    "dessert",
+    "snack",
+    "breakfast_brunch_dish",
+    "side_dish"
+  ],
+  "appetizer": [
+    "fried calamari",
+    "spring rolls",
+    "shrimp and grits",
+    "chicken wings",
+    "sashimi",
+    "ceviche",
+    "cheese plate",
+    "beef carpaccio",
+    "escargots",
+    "bruschetta",
+    "nachos",
+    "deviled eggs",
+    "mussels",
+    "takoyaki",
+    "gyoza",
+    "tuna tartare",
+    "samosa",
+    "crab cakes"
+  ],
+  "soup": [
+    "hot and sour soup",
+    "clam chowder",
+    "miso soup",
+    "ramen",
+    "french onion soup",
+    "lobster bisque"
+  ],
+  "salad": [
+    "caprese salad",
+    "seaweed salad",
+    "caesar salad"
+  ],
+  "sandwich": [
+    "hot dog",
+    "pulled pork sandwich",
+    "club sandwich",
+    "croque madame",
+    "hamburger"
+  ],
+  "main_course": [
+    "pork chop",
+    "lasagna",
+    "prime rib",
+    "grilled salmon",
+    "scallops",
+    "pad thai",
+    "peking duck",
+    "ravioli",
+    "pizza",
+    "gnocchi",
+    "spaghetti bolognese",
+    "baby back ribs",
+    "risotto",
+    "spaghetti carbonara",
+    "filet mignon",
+    "chicken curry",
+    "fried rice",
+    "fish and chips",
+    "tacos",
+    "sushi",
+    "chicken quesadilla",
+    "paella"
+  ],
+  "dessert": [
+    "carrot cake",
+    "chocolate cake",
+    "tiramisu",
+    "cannoli",
+    "creme brulee",
+    "frozen yogurt",
+    "apple pie",
+    "bread pudding",
+    "donuts",
+    "chocolate mousse",
+    "red velvet cake",
+    "beignets",
+    "strawberry shortcake",
+    "churros",
+    "ice cream",
+    "baklava",
+    "cheesecake"
+  ],
+  "snack": [
+    "poutine"
+  ],
+  "breakfast_brunch_dish": [
+    "eggs benedict",
+    "huevos rancheros",
+    "pancakes",
+    "breakfast burrito",
+    "french toast"
+  ],
+  "side_dish": [
+    "garlic bread",
+    "french fries",
+    "onion rings"
+  ]
+}

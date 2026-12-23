@@ -1,0 +1,110 @@
+{
+  "entity": [
+    "physical_entity"
+  ],
+  "physical_entity": [
+    "organism",
+    "artifact",
+    "food"
+  ],
+  "organism": [
+    "animal"
+  ],
+  "animal": [
+    "vertebrate",
+    "invertebrate"
+  ],
+  "vertebrate": [
+    "fish",
+    "bird",
+    "mammal",
+    "newt"
+  ],
+  "fish": [
+    "cartilaginous_fish",
+    "goldfish"
+  ],
+  "cartilaginous_fish": [
+    "hammerhead",
+    "great_white_shark"
+  ],
+  "bird": [
+    "goldfinch",
+    "hen",
+    "vulture"
+  ],
+  "mammal": [
+    "primate",
+    "carnivore",
+    "rodent",
+    "skunk",
+    "bison",
+    "grey_whale",
+    "llama",
+    "gazelle",
+    "koala"
+  ],
+  "primate": [
+    "orangutan",
+    "gibbon"
+  ],
+  "carnivore": [
+    "canid",
+    "hyena"
+  ],
+  "canid": [
+    "domestic_dog"
+  ],
+  "domestic_dog": [
+    "bloodhound",
+    "french_bulldog",
+    "golden_retriever",
+    "standard_poodle",
+    "beagle"
+  ],
+  "rodent": [
+    "guinea_pig"
+  ],
+  "invertebrate": [
+    "insect",
+    "scorpion",
+    "jellyfish"
+  ],
+  "insect": [
+    "monarch_butterfly",
+    "cockroach",
+    "ladybug"
+  ],
+  "artifact": [
+    "vehicle",
+    "musical_instrument",
+    "barn"
+  ],
+  "vehicle": [
+    "submarine",
+    "fire_engine",
+    "military_aircraft",
+    "tractor"
+  ],
+  "musical_instrument": [
+    "woodwind_instrument",
+    "violin",
+    "accordion"
+  ],
+  "woodwind_instrument": [
+    "saxophone"
+  ],
+  "food": [
+    "prepared_food",
+    "fruit",
+    "broccoli"
+  ],
+  "prepared_food": [
+    "hotdog"
+  ],
+  "fruit": [
+    "banana",
+    "Granny_Smith",
+    "strawberry"
+  ]
+}

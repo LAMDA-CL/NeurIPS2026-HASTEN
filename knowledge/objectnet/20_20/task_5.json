@@ -1,0 +1,187 @@
+{
+  "entity": [
+    "physical_object"
+  ],
+  "physical_object": [
+    "material",
+    "substance",
+    "biological_item",
+    "tool",
+    "container",
+    "clothing",
+    "hardware",
+    "kitchenware",
+    "household_item",
+    "eating_utensil"
+  ],
+  "material": [
+    "cork"
+  ],
+  "substance": [
+    "ice",
+    "detergent"
+  ],
+  "biological_item": [
+    "food",
+    "leaf"
+  ],
+  "food": [
+    "egg",
+    "lemon",
+    "coffee beans",
+    "cheese",
+    "canned food",
+    "cereal",
+    "butter",
+    "chocolate",
+    "jam",
+    "banana",
+    "orange"
+  ],
+  "tool": [
+    "kitchen_tool",
+    "personal_care_tool",
+    "pencil",
+    "marker",
+    "baseball bat",
+    "dust pan",
+    "eraser white board",
+    "drill",
+    "paintbrush",
+    "plunger"
+  ],
+  "kitchen_tool": [
+    "can opener",
+    "peeler",
+    "cutting board"
+  ],
+  "personal_care_tool": [
+    "loofah",
+    "nail clippers",
+    "lipstick",
+    "deodorant",
+    "mouthwash",
+    "comb",
+    "makeup brush"
+  ],
+  "container": [
+    "bag",
+    "drinkware",
+    "paint can",
+    "cooking oil bottle",
+    "basket",
+    "envelope",
+    "glue container",
+    "floss container",
+    "contact lens case",
+    "pill organizer",
+    "bottle cap",
+    "pill bottle",
+    "binder closed"
+  ],
+  "bag": [
+    "plastic bag",
+    "backpack",
+    "briefcase"
+  ],
+  "drinkware": [
+    "plastic cup",
+    "pitcher",
+    "beer bottle"
+  ],
+  "clothing": [
+    "upper_body_clothing",
+    "legwear",
+    "clothing_accessory",
+    "dress",
+    "bathrobe"
+  ],
+  "upper_body_clothing": [
+    "blouse"
+  ],
+  "legwear": [
+    "leggings",
+    "boots"
+  ],
+  "clothing_accessory": [
+    "oven mitts",
+    "dress shoe women",
+    "hairclip",
+    "hairtie",
+    "eyeglasses",
+    "bracelet",
+    "brooch",
+    "hat"
+  ],
+  "hardware": [
+    "extension cable",
+    "battery",
+    "padlock",
+    "laptop charger",
+    "computer mouse",
+    "combination lock",
+    "cellphone charger",
+    "headphones over ear",
+    "lighter",
+    "monitor",
+    "earbuds",
+    "bike pump",
+    "paperclip",
+    "nut for screw"
+  ],
+  "kitchenware": [
+    "baking sheet",
+    "frying pan",
+    "drying rack for dishes",
+    "coffee machine",
+    "placemat",
+    "microwave",
+    "paper plates",
+    "bottle stopper",
+    "mixing salad bowl"
+  ],
+  "household_item": [
+    "lighting_device",
+    "laundry_item",
+    "figurine or statue",
+    "laptop open",
+    "phone landline",
+    "notebook",
+    "air freshener",
+    "bench",
+    "keyboard",
+    "bicycle",
+    "dog bed",
+    "dvd player",
+    "chair",
+    "drawer open",
+    "coin money",
+    "alarm clock",
+    "fan",
+    "notepad",
+    "photograph printed",
+    "doormat",
+    "playing cards",
+    "calendar",
+    "pillow",
+    "bookend"
+  ],
+  "lighting_device": [
+    "light bulb",
+    "flashlight",
+    "candle"
+  ],
+  "laundry_item": [
+    "drying rack for clothes",
+    "blanket",
+    "clothes hanger",
+    "hand towel or rag",
+    "clothes hamper",
+    "bed sheet"
+  ],
+  "eating_utensil": [
+    "chopstick",
+    "drinking straw",
+    "fork"
+  ]
+}

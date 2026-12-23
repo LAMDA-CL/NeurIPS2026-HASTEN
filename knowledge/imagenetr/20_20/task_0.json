@@ -1,0 +1,72 @@
+{
+  "entity": [
+    "physical_entity"
+  ],
+  "physical_entity": [
+    "organism",
+    "artifact",
+    "food"
+  ],
+  "organism": [
+    "animal"
+  ],
+  "animal": [
+    "vertebrate",
+    "invertebrate"
+  ],
+  "vertebrate": [
+    "bird",
+    "mammal",
+    "newt"
+  ],
+  "bird": [
+    "vulture"
+  ],
+  "mammal": [
+    "carnivore",
+    "skunk",
+    "gazelle",
+    "koala"
+  ],
+  "carnivore": [
+    "canid",
+    "hyena"
+  ],
+  "canid": [
+    "domestic_dog"
+  ],
+  "domestic_dog": [
+    "golden_retriever",
+    "standard_poodle",
+    "beagle"
+  ],
+  "invertebrate": [
+    "scorpion",
+    "jellyfish"
+  ],
+  "artifact": [
+    "vehicle",
+    "musical_instrument"
+  ],
+  "vehicle": [
+    "submarine",
+    "fire_engine",
+    "military_aircraft",
+    "tractor"
+  ],
+  "musical_instrument": [
+    "woodwind_instrument"
+  ],
+  "woodwind_instrument": [
+    "saxophone"
+  ],
+  "food": [
+    "fruit",
+    "broccoli"
+  ],
+  "fruit": [
+    "banana",
+    "Granny_Smith",
+    "strawberry"
+  ]
+}

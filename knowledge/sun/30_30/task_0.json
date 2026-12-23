@@ -1,0 +1,85 @@
+{
+  "entity": [
+    "natural_feature",
+    "human_made_place"
+  ],
+  "natural_feature": [
+    "landform",
+    "ecosystem",
+    "cryospheric_feature"
+  ],
+  "landform": [
+    "mountain snowy"
+  ],
+  "ecosystem": [
+    "forest"
+  ],
+  "cryospheric_feature": [
+    "iceberg"
+  ],
+  "human_made_place": [
+    "building_or_complex",
+    "interior_space",
+    "transportation_infrastructure",
+    "recreational_facility",
+    "commercial_area",
+    "waste_site",
+    "residential_district"
+  ],
+  "building_or_complex": [
+    "booth_enclosure",
+    "abbey",
+    "campus",
+    "apartment building",
+    "castle",
+    "hangar",
+    "motel",
+    "cathedral"
+  ],
+  "interior_space": [
+    "room",
+    "balcony"
+  ],
+  "room": [
+    "dorm room",
+    "galley",
+    "instructional_room",
+    "office_space",
+    "computer room",
+    "control room",
+    "nursery",
+    "dinette",
+    "closet"
+  ],
+  "transportation_infrastructure": [
+    "boardwalk"
+  ],
+  "recreational_facility": [
+    "sports_facility",
+    "amusement park",
+    "skatepark",
+    "park"
+  ],
+  "sports_facility": [
+    "bowling alley"
+  ],
+  "commercial_area": [
+    "bakery",
+    "bistro"
+  ],
+  "waste_site": [
+    "garbage dump"
+  ],
+  "booth_enclosure": [
+    "booth"
+  ],
+  "residential_district": [
+    "medina"
+  ],
+  "instructional_room": [
+    "kindergarden classroom"
+  ],
+  "office_space": [
+    "home office"
+  ]
+}

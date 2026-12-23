@@ -1,0 +1,64 @@
+{
+  "entity": [
+    "aircraft"
+  ],
+  "aircraft": [
+    "airplane"
+  ],
+  "airplane": [
+    "military_aircraft",
+    "general_aviation_aircraft",
+    "commercial_airliner"
+  ],
+  "military_aircraft": [
+    "military_transport_aircraft",
+    "military_trainer_aircraft"
+  ],
+  "military_transport_aircraft": [
+    "C-47"
+  ],
+  "military_trainer_aircraft": [
+    "DHC-1"
+  ],
+  "general_aviation_aircraft": [
+    "SR-20",
+    "Cessna 560",
+    "Embraer Legacy 600",
+    "Falcon 2000",
+    "Model B200",
+    "Gulfstream IV"
+  ],
+  "commercial_airliner": [
+    "narrow_body_airliner",
+    "wide_body_airliner",
+    "regional_airliner"
+  ],
+  "narrow_body_airliner": [
+    "737-300",
+    "DC-9-30",
+    "737-800",
+    "DC-8",
+    "727-200",
+    "A318",
+    "737-900",
+    "DC-3",
+    "A321"
+  ],
+  "wide_body_airliner": [
+    "L-1011",
+    "767-300",
+    "A330-300",
+    "MD-11",
+    "777-200"
+  ],
+  "regional_airliner": [
+    "Metroliner",
+    "Fokker 50",
+    "Fokker 70",
+    "Fokker 100",
+    "Beechcraft 1900",
+    "ERJ 135",
+    "E-190",
+    "BAE 146-300"
+  ]
+}

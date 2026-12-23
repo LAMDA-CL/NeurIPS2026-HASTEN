@@ -1,0 +1,200 @@
+{
+  "entity": [
+    "physical_object"
+  ],
+  "physical_object": [
+    "natural_object",
+    "artifact"
+  ],
+  "natural_object": [
+    "leaf"
+  ],
+  "artifact": [
+    "container",
+    "clothing_or_accessory",
+    "kitchen_tool_or_utensil",
+    "cooking_vessel_or_bakeware",
+    "appliance_or_machine",
+    "electronic_device",
+    "lighting_device",
+    "furniture",
+    "stationery_or_office_supply",
+    "hygiene_or_personal_care_item",
+    "cleaning_item",
+    "food_item",
+    "toy_or_game",
+    "vehicle",
+    "sports_or_outdoor_equipment",
+    "lock_or_security_device",
+    "money_item",
+    "art_or_decor_item",
+    "hand_tool",
+    "bag_or_luggage",
+    "textile_item",
+    "grooming_tool",
+    "component_or_accessory",
+    "fastener_or_clip",
+    "household_accessory",
+    "medical_or_safety_item",
+    "bedding_item",
+    "hanger_or_rack",
+    "tableware"
+  ],
+  "container": [
+    "paint can",
+    "beer bottle",
+    "basket",
+    "glue container",
+    "clothes hamper",
+    "floss container",
+    "contact lens case",
+    "pill bottle"
+  ],
+  "clothing_or_accessory": [
+    "blouse",
+    "leggings",
+    "boots",
+    "dress",
+    "eyeglasses",
+    "bracelet",
+    "bathrobe",
+    "brooch",
+    "hat"
+  ],
+  "kitchen_tool_or_utensil": [
+    "oven mitts",
+    "can opener",
+    "chopstick",
+    "fork",
+    "peeler"
+  ],
+  "cooking_vessel_or_bakeware": [
+    "baking sheet",
+    "frying pan"
+  ],
+  "appliance_or_machine": [
+    "coffee machine",
+    "fan",
+    "microwave"
+  ],
+  "electronic_device": [
+    "laptop open",
+    "keyboard",
+    "dvd player",
+    "headphones over ear",
+    "alarm clock",
+    "earbuds"
+  ],
+  "lighting_device": [
+    "light bulb",
+    "flashlight",
+    "lighter",
+    "candle"
+  ],
+  "furniture": [
+    "bench",
+    "chair",
+    "drawer open"
+  ],
+  "stationery_or_office_supply": [
+    "pencil",
+    "notebook",
+    "marker",
+    "eraser white board",
+    "notepad",
+    "calendar",
+    "binder closed"
+  ],
+  "hygiene_or_personal_care_item": [
+    "loofah",
+    "deodorant"
+  ],
+  "cleaning_item": [
+    "plunger"
+  ],
+  "food_item": [
+    "egg",
+    "ice",
+    "coffee beans",
+    "cheese",
+    "butter",
+    "chocolate",
+    "jam",
+    "banana",
+    "orange"
+  ],
+  "toy_or_game": [
+    "playing cards"
+  ],
+  "vehicle": [
+    "bicycle"
+  ],
+  "sports_or_outdoor_equipment": [
+    "baseball bat",
+    "bike pump"
+  ],
+  "lock_or_security_device": [
+    "padlock",
+    "combination lock"
+  ],
+  "money_item": [
+    "coin money"
+  ],
+  "art_or_decor_item": [
+    "figurine or statue",
+    "photograph printed"
+  ],
+  "hand_tool": [
+    "drill",
+    "paintbrush"
+  ],
+  "bag_or_luggage": [
+    "backpack",
+    "briefcase"
+  ],
+  "textile_item": [
+    "hand towel or rag"
+  ],
+  "grooming_tool": [
+    "nail clippers",
+    "comb",
+    "makeup brush"
+  ],
+  "component_or_accessory": [
+    "extension cable",
+    "cork",
+    "battery",
+    "laptop charger",
+    "cellphone charger",
+    "bottle cap"
+  ],
+  "fastener_or_clip": [
+    "hairclip",
+    "paperclip",
+    "nut for screw"
+  ],
+  "household_accessory": [
+    "air freshener",
+    "doormat",
+    "bookend"
+  ],
+  "medical_or_safety_item": [
+    "pill organizer"
+  ],
+  "bedding_item": [
+    "bed sheet",
+    "pillow"
+  ],
+  "hanger_or_rack": [
+    "drying rack for clothes",
+    "clothes hanger"
+  ],
+  "tableware": [
+    "plastic cup",
+    "pitcher",
+    "placemat",
+    "drinking straw",
+    "paper plates",
+    "mixing salad bowl"
+  ]
+}

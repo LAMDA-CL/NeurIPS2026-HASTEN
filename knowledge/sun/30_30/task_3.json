@@ -1,0 +1,214 @@
+{
+  "entity": [
+    "natural_feature",
+    "human_made_place",
+    "vehicle"
+  ],
+  "natural_feature": [
+    "landform",
+    "water_body",
+    "ecosystem",
+    "cryospheric_feature"
+  ],
+  "landform": [
+    "coastal_landscape",
+    "canyon",
+    "islet",
+    "cavern",
+    "mountain snowy"
+  ],
+  "water_body": [
+    "river",
+    "bayou",
+    "ocean"
+  ],
+  "ecosystem": [
+    "forest",
+    "marsh",
+    "desert"
+  ],
+  "cryospheric_feature": [
+    "iceberg",
+    "crevasse"
+  ],
+  "human_made_place": [
+    "building_or_complex",
+    "interior_space",
+    "transportation_infrastructure",
+    "recreational_facility",
+    "commercial_area",
+    "industrial_facility",
+    "waste_site",
+    "excavation_site",
+    "agricultural_area",
+    "arch",
+    "residential_district",
+    "barndoor",
+    "fountain",
+    "courtyard",
+    "bow window"
+  ],
+  "building_or_complex": [
+    "planetarium",
+    "art school",
+    "conference center",
+    "booth_enclosure",
+    "christian_worship_building",
+    "palace",
+    "abbey",
+    "courthouse",
+    "airport_terminal_area",
+    "residential_dwelling",
+    "art gallery",
+    "campus",
+    "control tower",
+    "apartment building",
+    "aquarium",
+    "castle",
+    "hangar",
+    "hotel",
+    "motel",
+    "cathedral",
+    "garage"
+  ],
+  "interior_space": [
+    "room",
+    "atrium",
+    "control_cabin",
+    "ship_deck_area",
+    "balcony",
+    "bus interior",
+    "car interior"
+  ],
+  "room": [
+    "dorm room",
+    "dining room",
+    "parlor",
+    "galley",
+    "locker room",
+    "instructional_room",
+    "office_space",
+    "computer room",
+    "hospital room",
+    "kitchenette",
+    "control room",
+    "jail cell",
+    "playroom",
+    "nursery",
+    "dinette",
+    "art studio",
+    "engine room",
+    "lobby",
+    "anechoic chamber",
+    "conference room",
+    "closet",
+    "cafeteria",
+    "physics laboratory",
+    "apse"
+  ],
+  "transportation_infrastructure": [
+    "escalator",
+    "boardwalk",
+    "lock chamber",
+    "heliport",
+    "landing deck",
+    "parking lot",
+    "aqueduct",
+    "forest path"
+  ],
+  "recreational_facility": [
+    "sports_facility",
+    "carrousel",
+    "ski resort",
+    "jacuzzi",
+    "amusement park",
+    "hot tub",
+    "sandbox",
+    "skatepark",
+    "amphitheater",
+    "park"
+  ],
+  "sports_facility": [
+    "basketball court",
+    "putting green",
+    "riding arena",
+    "ice skating rink",
+    "bowling alley",
+    "fairway",
+    "martial arts gym",
+    "ski slope",
+    "racing_venue",
+    "gymnasium",
+    "golf course",
+    "baseball field"
+  ],
+  "commercial_area": [
+    "food court",
+    "restaurant patio",
+    "diner",
+    "general store",
+    "fastfood restaurant",
+    "bakery",
+    "bistro"
+  ],
+  "industrial_facility": [
+    "auto factory",
+    "brewery",
+    "oil refinery",
+    "oilrig"
+  ],
+  "waste_site": [
+    "garbage dump"
+  ],
+  "excavation_site": [
+    "excavation"
+  ],
+  "vehicle": [
+    "watercraft"
+  ],
+  "watercraft": [
+    "raft"
+  ],
+  "agricultural_area": [
+    "orchard",
+    "corn field",
+    "field"
+  ],
+  "airport_terminal_area": [
+    "airport terminal",
+    "baggage claim"
+  ],
+  "booth_enclosure": [
+    "booth"
+  ],
+  "coastal_landscape": [
+    "coast",
+    "beach"
+  ],
+  "ship_deck_area": [
+    "lido deck"
+  ],
+  "residential_district": [
+    "medina"
+  ],
+  "instructional_room": [
+    "classroom",
+    "kindergarden classroom"
+  ],
+  "office_space": [
+    "office",
+    "home office"
+  ],
+  "racing_venue": [
+    "raceway"
+  ],
+  "residential_dwelling": [
+    "house"
+  ],
+  "christian_worship_building": [
+    "church"
+  ],
+  "control_cabin": [
+    "pilothouse"
+  ]
+}

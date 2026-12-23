@@ -1,0 +1,250 @@
+{
+  "entity": [
+    "natural_environment",
+    "built_environment",
+    "unclassified"
+  ],
+  "natural_environment": [
+    "landform",
+    "water_body",
+    "cryosphere_feature",
+    "forest_or_vegetation_area",
+    "agricultural_area"
+  ],
+  "landform": [
+    "excavation",
+    "canyon",
+    "coast",
+    "beach",
+    "islet",
+    "butte",
+    "cavern",
+    "mountain snowy",
+    "desert"
+  ],
+  "water_body": [
+    "river",
+    "bayou",
+    "ocean",
+    "marsh"
+  ],
+  "cryosphere_feature": [
+    "iceberg",
+    "crevasse",
+    "ice floe"
+  ],
+  "forest_or_vegetation_area": [
+    "forest"
+  ],
+  "agricultural_area": [
+    "corn field",
+    "orchard",
+    "field"
+  ],
+  "built_environment": [
+    "settlement_or_complex",
+    "transportation_infrastructure",
+    "maritime_structure",
+    "vehicle_or_conveyance",
+    "outdoor_recreational_area",
+    "garden_or_park",
+    "amusement_and_entertainment_venue",
+    "sports_facility",
+    "commercial_venue",
+    "industrial_or_power_facility",
+    "religious_structure",
+    "educational_facility",
+    "civic_facility",
+    "utility_infrastructure",
+    "parking_facility",
+    "play_area",
+    "animal_facility",
+    "waste_site",
+    "observation_facility",
+    "booth_or_kiosk",
+    "circulation_or_vertical_transport",
+    "interior_space",
+    "architectural_element",
+    "building_or_shelter"
+  ],
+  "settlement_or_complex": [
+    "ski resort",
+    "medina",
+    "campus"
+  ],
+  "transportation_infrastructure": [
+    "railroad track",
+    "boardwalk",
+    "airport terminal",
+    "heliport",
+    "runway",
+    "forest path"
+  ],
+  "maritime_structure": [
+    "lock chamber"
+  ],
+  "vehicle_or_conveyance": [
+    "raft",
+    "lido deck",
+    "landing deck",
+    "pilothouse"
+  ],
+  "outdoor_recreational_area": [
+    "jacuzzi",
+    "hot tub",
+    "campsite",
+    "patio",
+    "ski slope"
+  ],
+  "garden_or_park": [
+    "cottage garden",
+    "botanical garden",
+    "fountain",
+    "park"
+  ],
+  "amusement_and_entertainment_venue": [
+    "carrousel",
+    "casino",
+    "amusement park",
+    "amphitheater"
+  ],
+  "sports_facility": [
+    "riding arena",
+    "putting green",
+    "basketball court",
+    "ice skating rink",
+    "bowling alley",
+    "fairway",
+    "martial arts gym",
+    "firing range",
+    "skatepark",
+    "raceway",
+    "gymnasium",
+    "golf course",
+    "baseball field",
+    "athletic field"
+  ],
+  "commercial_venue": [
+    "food court",
+    "bazaar",
+    "diner",
+    "general store",
+    "conference center",
+    "fastfood restaurant",
+    "art gallery",
+    "restaurant patio",
+    "bakery",
+    "bistro",
+    "restaurant",
+    "delicatessen",
+    "cafeteria"
+  ],
+  "industrial_or_power_facility": [
+    "auto factory",
+    "brewery",
+    "factory",
+    "oil refinery",
+    "industrial area",
+    "oilrig"
+  ],
+  "religious_structure": [
+    "church",
+    "abbey",
+    "pagoda",
+    "cathedral"
+  ],
+  "educational_facility": [
+    "art school",
+    "planetarium"
+  ],
+  "civic_facility": [
+    "courthouse",
+    "hospital"
+  ],
+  "utility_infrastructure": [
+    "aqueduct"
+  ],
+  "parking_facility": [
+    "parking lot"
+  ],
+  "play_area": [
+    "sandbox"
+  ],
+  "animal_facility": [
+    "chicken coop",
+    "aquarium"
+  ],
+  "waste_site": [
+    "garbage dump"
+  ],
+  "observation_facility": [
+    "control tower"
+  ],
+  "booth_or_kiosk": [
+    "booth"
+  ],
+  "circulation_or_vertical_transport": [
+    "escalator",
+    "elevator shaft"
+  ],
+  "interior_space": [
+    "dorm room",
+    "dining room",
+    "parlor",
+    "locker room",
+    "classroom",
+    "galley",
+    "office",
+    "poolroom",
+    "hospital room",
+    "hotel room",
+    "kitchenette",
+    "computer room",
+    "lecture room",
+    "control room",
+    "jail cell",
+    "playroom",
+    "bus interior",
+    "art studio",
+    "dinette",
+    "engine room",
+    "lobby",
+    "server room",
+    "anechoic chamber",
+    "airplane cabin",
+    "conference room",
+    "car interior",
+    "banquet hall",
+    "kindergarden classroom",
+    "home office",
+    "closet",
+    "sauna",
+    "physics laboratory",
+    "recreation room",
+    "baggage claim"
+  ],
+  "architectural_element": [
+    "cloister",
+    "arch",
+    "atrium",
+    "balcony",
+    "barndoor",
+    "courtyard",
+    "bow window",
+    "pulpit",
+    "apse"
+  ],
+  "building_or_shelter": [
+    "palace",
+    "house",
+    "apartment building",
+    "castle",
+    "hangar",
+    "hotel",
+    "motel",
+    "garage"
+  ],
+  "unclassified": [
+    "nursery"
+  ]
+}

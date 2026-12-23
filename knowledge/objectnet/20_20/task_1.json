@@ -1,0 +1,98 @@
+{
+  "entity": [
+    "physical_object"
+  ],
+  "physical_object": [
+    "material",
+    "biological_item",
+    "tool",
+    "container",
+    "clothing",
+    "hardware",
+    "household_item",
+    "eating_utensil"
+  ],
+  "material": [
+    "cork"
+  ],
+  "biological_item": [
+    "food",
+    "leaf"
+  ],
+  "food": [
+    "egg",
+    "coffee beans",
+    "banana",
+    "orange"
+  ],
+  "tool": [
+    "kitchen_tool",
+    "personal_care_tool",
+    "pencil",
+    "baseball bat",
+    "drill",
+    "paintbrush"
+  ],
+  "kitchen_tool": [
+    "can opener",
+    "peeler"
+  ],
+  "personal_care_tool": [
+    "nail clippers"
+  ],
+  "container": [
+    "bag",
+    "drinkware",
+    "paint can",
+    "contact lens case",
+    "pill bottle"
+  ],
+  "bag": [
+    "backpack",
+    "briefcase"
+  ],
+  "drinkware": [
+    "pitcher"
+  ],
+  "clothing": [
+    "legwear",
+    "clothing_accessory",
+    "dress",
+    "bathrobe"
+  ],
+  "legwear": [
+    "boots"
+  ],
+  "clothing_accessory": [
+    "hairclip",
+    "eyeglasses"
+  ],
+  "hardware": [
+    "extension cable",
+    "battery"
+  ],
+  "household_item": [
+    "lighting_device",
+    "laundry_item",
+    "figurine or statue",
+    "notebook",
+    "air freshener",
+    "bicycle",
+    "chair",
+    "alarm clock",
+    "fan",
+    "photograph printed",
+    "calendar",
+    "bookend"
+  ],
+  "lighting_device": [
+    "flashlight"
+  ],
+  "laundry_item": [
+    "drying rack for clothes",
+    "hand towel or rag"
+  ],
+  "eating_utensil": [
+    "fork"
+  ]
+}

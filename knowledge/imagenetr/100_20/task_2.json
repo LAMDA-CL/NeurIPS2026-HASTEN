@@ -1,0 +1,282 @@
+{
+  "entity": [
+    "organism",
+    "artifact",
+    "natural_structure"
+  ],
+  "organism": [
+    "animal",
+    "plant",
+    "fungus"
+  ],
+  "animal": [
+    "mammal",
+    "bird",
+    "reptile",
+    "amphibian",
+    "fish",
+    "arthropod",
+    "echinoderm",
+    "cnidarian",
+    "mollusk"
+  ],
+  "mammal": [
+    "primate",
+    "carnivoran",
+    "rodent",
+    "lagomorph",
+    "ungulate",
+    "marine_mammal",
+    "koala"
+  ],
+  "primate": [
+    "baboon",
+    "human",
+    "orangutan",
+    "gorilla",
+    "gibbon"
+  ],
+  "human": [
+    "baseball_player"
+  ],
+  "carnivoran": [
+    "feline",
+    "canid",
+    "skunk",
+    "hyena",
+    "panda",
+    "meerkat",
+    "polar_bear"
+  ],
+  "feline": [
+    "cheetah",
+    "tabby_cat",
+    "snow_leopard"
+  ],
+  "canid": [
+    "dog",
+    "timber_wolf",
+    "red_fox"
+  ],
+  "dog": [
+    "dog_breed"
+  ],
+  "dog_breed": [
+    "bloodhound",
+    "border_collie",
+    "french_bulldog",
+    "labrador_retriever",
+    "whippet",
+    "west_highland_white_terrier",
+    "afghan_hound",
+    "collie",
+    "dalmatian",
+    "toy_poodle",
+    "pembroke_welsh_corgi",
+    "german_shepherd_dog",
+    "scottish_terrier",
+    "golden_retriever",
+    "saint_bernard",
+    "pomeranian",
+    "rottweiler",
+    "italian_greyhound",
+    "boxer",
+    "pug",
+    "standard_poodle",
+    "chow_chow",
+    "beagle"
+  ],
+  "rodent": [
+    "guinea_pig",
+    "porcupine",
+    "fox_squirrel"
+  ],
+  "lagomorph": [
+    "wood_rabbit"
+  ],
+  "ungulate": [
+    "bison",
+    "hippopotamus",
+    "pig",
+    "gazelle",
+    "llama"
+  ],
+  "marine_mammal": [
+    "grey_whale",
+    "killer_whale"
+  ],
+  "bird": [
+    "duck",
+    "goldfinch",
+    "hummingbird",
+    "bald_eagle",
+    "hen",
+    "american_egret",
+    "vulture",
+    "peacock"
+  ],
+  "reptile": [
+    "cobra",
+    "iguana",
+    "African_chameleon"
+  ],
+  "amphibian": [
+    "newt",
+    "tree_frog",
+    "axolotl"
+  ],
+  "fish": [
+    "goldfish",
+    "clown_fish",
+    "puffer_fish",
+    "hammerhead",
+    "stingray",
+    "eel",
+    "great_white_shark"
+  ],
+  "arthropod": [
+    "insect",
+    "arachnid",
+    "crustacean",
+    "myriapod"
+  ],
+  "insect": [
+    "ant",
+    "monarch_butterfly",
+    "grasshopper",
+    "cockroach",
+    "dragonfly",
+    "ladybug",
+    "fly"
+  ],
+  "arachnid": [
+    "scorpion",
+    "tarantula"
+  ],
+  "crustacean": [
+    "hermit_crab"
+  ],
+  "myriapod": [
+    "centipede"
+  ],
+  "echinoderm": [
+    "starfish"
+  ],
+  "cnidarian": [
+    "jellyfish"
+  ],
+  "mollusk": [
+    "snail"
+  ],
+  "plant": [
+    "fruit",
+    "vegetable"
+  ],
+  "fruit": [
+    "banana",
+    "pomegranate",
+    "Granny_Smith",
+    "lemon",
+    "acorn",
+    "pineapple",
+    "strawberry"
+  ],
+  "vegetable": [
+    "cabbage",
+    "broccoli"
+  ],
+  "fungus": [
+    "mushroom"
+  ],
+  "natural_structure": [
+    "spider_web"
+  ],
+  "artifact": [
+    "tool_or_implement",
+    "vehicle",
+    "building_or_structure",
+    "container",
+    "musical_instrument",
+    "clothing_or_accessory",
+    "protective_gear",
+    "sports_equipment",
+    "optical_device",
+    "weapon",
+    "recreational_device",
+    "food_item"
+  ],
+  "tool_or_implement": [
+    "hatchet",
+    "hammer",
+    "lawn_mower",
+    "broom",
+    "wheelbarrow"
+  ],
+  "vehicle": [
+    "land_vehicle",
+    "watercraft",
+    "military_aircraft"
+  ],
+  "land_vehicle": [
+    "fire_engine",
+    "steam_locomotive",
+    "ambulance",
+    "tank",
+    "pickup_truck",
+    "tractor"
+  ],
+  "watercraft": [
+    "submarine"
+  ],
+  "building_or_structure": [
+    "barn"
+  ],
+  "container": [
+    "wine_bottle",
+    "vase",
+    "mailbox",
+    "bathtub",
+    "bucket"
+  ],
+  "musical_instrument": [
+    "trombone",
+    "flute",
+    "electric_guitar",
+    "violin",
+    "accordion",
+    "saxophone",
+    "harmonica",
+    "harp"
+  ],
+  "clothing_or_accessory": [
+    "cowboy_hat",
+    "lab_coat"
+  ],
+  "protective_gear": [
+    "gasmask",
+    "parachute"
+  ],
+  "sports_equipment": [
+    "rugby_ball",
+    "tennis_ball",
+    "basketball"
+  ],
+  "optical_device": [
+    "binoculars"
+  ],
+  "weapon": [
+    "cannon",
+    "revolver",
+    "missile"
+  ],
+  "recreational_device": [
+    "carousel"
+  ],
+  "food_item": [
+    "pizza",
+    "burrito",
+    "bagel",
+    "cheeseburger",
+    "hotdog"
+  ]
+}

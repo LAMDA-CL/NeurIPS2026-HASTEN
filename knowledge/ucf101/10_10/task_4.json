@@ -1,0 +1,78 @@
+{
+  "entity": [
+    "physical_activity"
+  ],
+  "physical_activity": [
+    "sport",
+    "sport_technique",
+    "exercise",
+    "culinary_skill",
+    "locomotor_movement",
+    "Shaving Beard",
+    "Mopping Floor",
+    "Playing Daf",
+    "Juggling Balls",
+    "Blowing Candles",
+    "Salsa Spin",
+    "Apply Lipstick",
+    "Playing Cello",
+    "Playing Tabla",
+    "Head Massage",
+    "Military Parade",
+    "Playing Dhol",
+    "Brushing Teeth",
+    "Drumming"
+  ],
+  "sport": [
+    "Ice Dancing",
+    "Throw Discus",
+    "Skate Boarding",
+    "Bowling",
+    "Parallel Bars",
+    "Long Jump",
+    "Shotput",
+    "Biking",
+    "Sky Diving",
+    "Rafting",
+    "Javelin Throw",
+    "Horse Race",
+    "Skiing",
+    "Skijet",
+    "Pommel Horse",
+    "Horse Riding",
+    "Still Rings"
+  ],
+  "sport_technique": [
+    "Table Tennis Shot",
+    "Basketball Dunk",
+    "Punch",
+    "Front Crawl",
+    "Nunchucks",
+    "Soccer Juggling",
+    "Baseball Pitch",
+    "Soccer Penalty",
+    "Tennis Swing",
+    "Cricket Shot",
+    "Field Hockey Penalty"
+  ],
+  "exercise": [
+    "weightlifting_exercise",
+    "bodyweight_exercise",
+    "Boxing Punching Bag",
+    "Tai Chi",
+    "Boxing Speed Bag"
+  ],
+  "weightlifting_exercise": [
+    "Clean And Jerk",
+    "Bench Press"
+  ],
+  "bodyweight_exercise": [
+    "Rope Climbing"
+  ],
+  "culinary_skill": [
+    "Mixing"
+  ],
+  "locomotor_movement": [
+    "Baby Crawling"
+  ]
+}

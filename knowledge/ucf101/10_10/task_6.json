@@ -1,0 +1,98 @@
+{
+  "entity": [
+    "physical_activity"
+  ],
+  "physical_activity": [
+    "sport",
+    "sport_technique",
+    "exercise",
+    "culinary_skill",
+    "locomotor_movement",
+    "Shaving Beard",
+    "Mopping Floor",
+    "Playing Daf",
+    "Juggling Balls",
+    "Apply Eye Makeup",
+    "Hammering",
+    "Blowing Candles",
+    "Salsa Spin",
+    "Apply Lipstick",
+    "Playing Violin",
+    "Playing Sitar",
+    "Playing Cello",
+    "Playing Tabla",
+    "Head Massage",
+    "Military Parade",
+    "Writing On Board",
+    "Playing Dhol",
+    "Brushing Teeth",
+    "Drumming"
+  ],
+  "sport": [
+    "Ice Dancing",
+    "Cliff Diving",
+    "Throw Discus",
+    "Hammer Throw",
+    "Sumo Wrestling",
+    "Skate Boarding",
+    "Bowling",
+    "Parallel Bars",
+    "Long Jump",
+    "Surfing",
+    "Shotput",
+    "Biking",
+    "Sky Diving",
+    "Rafting",
+    "Javelin Throw",
+    "Horse Race",
+    "Skiing",
+    "Skijet",
+    "Pommel Horse",
+    "Archery",
+    "Horse Riding",
+    "Still Rings",
+    "Uneven Bars"
+  ],
+  "sport_technique": [
+    "Table Tennis Shot",
+    "Basketball Dunk",
+    "Punch",
+    "Front Crawl",
+    "Nunchucks",
+    "Cricket Bowling",
+    "Soccer Juggling",
+    "Baseball Pitch",
+    "Soccer Penalty",
+    "Tennis Swing",
+    "Cricket Shot",
+    "Field Hockey Penalty",
+    "Volleyball Spiking"
+  ],
+  "exercise": [
+    "weightlifting_exercise",
+    "bodyweight_exercise",
+    "Boxing Punching Bag",
+    "Tai Chi",
+    "Boxing Speed Bag",
+    "Hula Hoop"
+  ],
+  "weightlifting_exercise": [
+    "Clean And Jerk",
+    "Bench Press"
+  ],
+  "bodyweight_exercise": [
+    "Body Weight Squats",
+    "Wall Pushups",
+    "Rope Climbing",
+    "Push Ups"
+  ],
+  "culinary_skill": [
+    "Cutting In Kitchen",
+    "Mixing"
+  ],
+  "locomotor_movement": [
+    "Baby Crawling",
+    "Handstand Walking",
+    "Walking With Dog"
+  ]
+}

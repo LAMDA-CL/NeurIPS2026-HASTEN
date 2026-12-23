@@ -1,0 +1,74 @@
+{
+  "entity": [
+    "bird"
+  ],
+  "bird": [
+    "warbler",
+    "albatross",
+    "oriole",
+    "swallow",
+    "sparrow",
+    "merganser",
+    "woodpecker",
+    "Frigatebird",
+    "Western Wood Pewee",
+    "Glaucous winged Gull",
+    "Parakeet Auklet",
+    "Cardinal",
+    "Long tailed Jaeger",
+    "Rusty Blackbird",
+    "Brown Creeper",
+    "Pacific Loon",
+    "American Pipit",
+    "Pied billed Grebe",
+    "kingfisher",
+    "pelican",
+    "Crested Auklet",
+    "Rufous Hummingbird",
+    "Yellow bellied Flycatcher",
+    "Red winged Blackbird",
+    "Common Raven",
+    "Shiny Cowbird"
+  ],
+  "warbler": [
+    "Louisiana Waterthrush",
+    "Ovenbird",
+    "Magnolia Warbler",
+    "Pine Warbler",
+    "Black throated Blue Warbler",
+    "Prairie Warbler",
+    "Nashville Warbler",
+    "Yellow Warbler"
+  ],
+  "albatross": [
+    "Sooty Albatross",
+    "Black footed Albatross",
+    "Laysan Albatross"
+  ],
+  "oriole": [
+    "Baltimore Oriole"
+  ],
+  "swallow": [
+    "Cliff Swallow"
+  ],
+  "sparrow": [
+    "Baird Sparrow",
+    "Clay colored Sparrow"
+  ],
+  "merganser": [
+    "Hooded Merganser"
+  ],
+  "woodpecker": [
+    "Downy Woodpecker",
+    "Northern Flicker",
+    "Pileated Woodpecker",
+    "Red bellied Woodpecker"
+  ],
+  "kingfisher": [
+    "Pied Kingfisher"
+  ],
+  "pelican": [
+    "White Pelican",
+    "Brown Pelican"
+  ]
+}

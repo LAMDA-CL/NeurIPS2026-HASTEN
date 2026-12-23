@@ -1,0 +1,84 @@
+{
+  "entity": [
+    "aircraft"
+  ],
+  "aircraft": [
+    "airplane"
+  ],
+  "airplane": [
+    "military_aircraft",
+    "general_aviation_aircraft",
+    "commercial_airliner"
+  ],
+  "military_aircraft": [
+    "military_transport_aircraft",
+    "military_trainer_aircraft",
+    "F-16A/B"
+  ],
+  "military_transport_aircraft": [
+    "C-47",
+    "Il-76"
+  ],
+  "military_trainer_aircraft": [
+    "Hawk T1",
+    "DHC-1"
+  ],
+  "general_aviation_aircraft": [
+    "SR-20",
+    "Global Express",
+    "Cessna 560",
+    "Embraer Legacy 600",
+    "Falcon 2000",
+    "Model B200",
+    "PA-28",
+    "Gulfstream IV",
+    "Gulfstream V"
+  ],
+  "commercial_airliner": [
+    "narrow_body_airliner",
+    "wide_body_airliner",
+    "regional_airliner"
+  ],
+  "narrow_body_airliner": [
+    "737-300",
+    "DC-6",
+    "757-300",
+    "DC-9-30",
+    "737-800",
+    "DC-8",
+    "727-200",
+    "737-600",
+    "A318",
+    "Boeing 717",
+    "737-900",
+    "DC-3",
+    "A321"
+  ],
+  "wide_body_airliner": [
+    "777-300",
+    "767-200",
+    "747-100",
+    "747-400",
+    "A340-500",
+    "L-1011",
+    "767-300",
+    "A330-300",
+    "DC-10",
+    "MD-11",
+    "777-200"
+  ],
+  "regional_airliner": [
+    "Metroliner",
+    "Fokker 50",
+    "DHC-6",
+    "CRJ-700",
+    "Fokker 70",
+    "Fokker 100",
+    "CRJ-200",
+    "Beechcraft 1900",
+    "ERJ 135",
+    "E-190",
+    "BAE 146-300",
+    "DHC-8-100"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "entity": [
+    "dish"
+  ],
+  "dish": [
+    "appetizer",
+    "soup",
+    "salad",
+    "sandwich",
+    "main_course",
+    "dessert",
+    "snack",
+    "breakfast_brunch_dish",
+    "side_dish"
+  ],
+  "appetizer": [
+    "fried calamari",
+    "spring rolls",
+    "shrimp and grits",
+    "chicken wings",
+    "ceviche",
+    "cheese plate",
+    "beef carpaccio",
+    "bruschetta",
+    "mussels",
+    "gyoza",
+    "samosa",
+    "crab cakes"
+  ],
+  "soup": [
+    "hot and sour soup",
+    "ramen",
+    "french onion soup",
+    "lobster bisque"
+  ],
+  "salad": [
+    "caprese salad"
+  ],
+  "sandwich": [
+    "hot dog",
+    "pulled pork sandwich",
+    "croque madame",
+    "hamburger"
+  ],
+  "main_course": [
+    "pork chop",
+    "lasagna",
+    "prime rib",
+    "grilled salmon",
+    "pad thai",
+    "peking duck",
+    "ravioli",
+    "pizza",
+    "spaghetti bolognese",
+    "baby back ribs",
+    "risotto",
+    "spaghetti carbonara",
+    "fried rice",
+    "fish and chips",
+    "chicken quesadilla"
+  ],
+  "dessert": [
+    "frozen yogurt",
+    "bread pudding",
+    "donuts",
+    "red velvet cake",
+    "beignets",
+    "churros",
+    "ice cream",
+    "cheesecake"
+  ],
+  "snack": [
+    "poutine"
+  ],
+  "breakfast_brunch_dish": [
+    "huevos rancheros",
+    "pancakes",
+    "breakfast burrito"
+  ],
+  "side_dish": [
+    "french fries",
+    "onion rings"
+  ]
+}

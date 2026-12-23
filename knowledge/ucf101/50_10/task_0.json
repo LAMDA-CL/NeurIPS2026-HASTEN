@@ -1,0 +1,156 @@
+{
+  "entity": [
+    "physical_activity"
+  ],
+  "physical_activity": [
+    "sport",
+    "exercise",
+    "performing_art",
+    "everyday_activity",
+    "infant_activity",
+    "manual_work_activity"
+  ],
+  "sport": [
+    "team_sport",
+    "racket_sport",
+    "athletics",
+    "gymnastics_sport",
+    "water_sport",
+    "cycling_sport",
+    "board_sport",
+    "precision_sport",
+    "aerial_sport",
+    "strength_sport",
+    "Horse Race",
+    "Skiing",
+    "Horse Riding"
+  ],
+  "exercise": [
+    "strength_exercise",
+    "cardio_exercise",
+    "combat_training_exercise"
+  ],
+  "performing_art": [
+    "music_performance",
+    "dance_performance",
+    "circus_performance",
+    "marching_performance"
+  ],
+  "everyday_activity": [
+    "household_activity",
+    "personal_care_activity",
+    "ritual_activity"
+  ],
+  "infant_activity": [
+    "Baby Crawling"
+  ],
+  "manual_work_activity": [
+    "food_preparation_activity"
+  ],
+  "household_activity": [
+    "Mopping Floor"
+  ],
+  "personal_care_activity": [
+    "Shaving Beard",
+    "Apply Lipstick",
+    "Head Massage",
+    "Brushing Teeth"
+  ],
+  "ritual_activity": [
+    "Blowing Candles"
+  ],
+  "food_preparation_activity": [
+    "Mixing"
+  ],
+  "strength_exercise": [
+    "Bench Press"
+  ],
+  "cardio_exercise": [
+    "Tai Chi"
+  ],
+  "combat_training_exercise": [
+    "Boxing Punching Bag",
+    "Punch",
+    "Nunchucks",
+    "Boxing Speed Bag"
+  ],
+  "music_performance": [
+    "Playing Daf",
+    "Playing Cello",
+    "Playing Tabla",
+    "Playing Dhol",
+    "Drumming"
+  ],
+  "dance_performance": [
+    "Ice Dancing",
+    "Salsa Spin"
+  ],
+  "circus_performance": [
+    "Juggling Balls"
+  ],
+  "marching_performance": [
+    "Military Parade"
+  ],
+  "team_sport": [
+    "basketball_activity",
+    "cricket_activity",
+    "Soccer Juggling",
+    "Soccer Penalty",
+    "Baseball Pitch",
+    "Field Hockey Penalty"
+  ],
+  "basketball_activity": [
+    "Basketball Dunk"
+  ],
+  "cricket_activity": [
+    "Cricket Shot"
+  ],
+  "racket_sport": [
+    "table_tennis_activity",
+    "Tennis Swing"
+  ],
+  "table_tennis_activity": [
+    "Table Tennis Shot"
+  ],
+  "athletics": [
+    "athletics_jump_event",
+    "athletics_throw_event"
+  ],
+  "athletics_jump_event": [
+    "Long Jump"
+  ],
+  "athletics_throw_event": [
+    "Throw Discus",
+    "Shotput",
+    "Javelin Throw"
+  ],
+  "gymnastics_sport": [
+    "Parallel Bars",
+    "Rope Climbing",
+    "Pommel Horse",
+    "Still Rings"
+  ],
+  "water_sport": [
+    "swimming_sport",
+    "Rafting",
+    "Skijet"
+  ],
+  "swimming_sport": [
+    "Front Crawl"
+  ],
+  "cycling_sport": [
+    "Biking"
+  ],
+  "board_sport": [
+    "Skate Boarding"
+  ],
+  "precision_sport": [
+    "Bowling"
+  ],
+  "aerial_sport": [
+    "Sky Diving"
+  ],
+  "strength_sport": [
+    "Clean And Jerk"
+  ]
+}

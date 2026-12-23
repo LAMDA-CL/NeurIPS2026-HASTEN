@@ -1,0 +1,142 @@
+{
+  "entity": [
+    "physical_entity"
+  ],
+  "physical_entity": [
+    "organism",
+    "artifact",
+    "food"
+  ],
+  "organism": [
+    "animal"
+  ],
+  "animal": [
+    "vertebrate",
+    "invertebrate"
+  ],
+  "vertebrate": [
+    "fish",
+    "bird",
+    "mammal",
+    "newt"
+  ],
+  "fish": [
+    "cartilaginous_fish",
+    "goldfish"
+  ],
+  "cartilaginous_fish": [
+    "hammerhead",
+    "great_white_shark"
+  ],
+  "bird": [
+    "duck",
+    "goldfinch",
+    "hen",
+    "american_egret",
+    "vulture",
+    "peacock"
+  ],
+  "mammal": [
+    "primate",
+    "carnivore",
+    "rodent",
+    "skunk",
+    "bison",
+    "grey_whale",
+    "llama",
+    "gazelle",
+    "killer_whale",
+    "koala"
+  ],
+  "primate": [
+    "baboon",
+    "orangutan",
+    "gorilla",
+    "baseball_player",
+    "gibbon"
+  ],
+  "carnivore": [
+    "felid",
+    "canid",
+    "hyena",
+    "meerkat"
+  ],
+  "felid": [
+    "tabby_cat"
+  ],
+  "canid": [
+    "domestic_dog"
+  ],
+  "domestic_dog": [
+    "bloodhound",
+    "french_bulldog",
+    "collie",
+    "golden_retriever",
+    "standard_poodle",
+    "beagle"
+  ],
+  "rodent": [
+    "guinea_pig",
+    "porcupine"
+  ],
+  "invertebrate": [
+    "insect",
+    "scorpion",
+    "jellyfish",
+    "tarantula"
+  ],
+  "insect": [
+    "monarch_butterfly",
+    "cockroach",
+    "dragonfly",
+    "ladybug"
+  ],
+  "artifact": [
+    "tool",
+    "container",
+    "vehicle",
+    "musical_instrument",
+    "protective_equipment",
+    "carousel",
+    "barn",
+    "basketball"
+  ],
+  "tool": [
+    "hammer"
+  ],
+  "container": [
+    "vase"
+  ],
+  "vehicle": [
+    "submarine",
+    "fire_engine",
+    "military_aircraft",
+    "tractor"
+  ],
+  "musical_instrument": [
+    "woodwind_instrument",
+    "electric_guitar",
+    "violin",
+    "accordion"
+  ],
+  "woodwind_instrument": [
+    "saxophone"
+  ],
+  "protective_equipment": [
+    "lab_coat"
+  ],
+  "food": [
+    "prepared_food",
+    "fruit",
+    "broccoli"
+  ],
+  "prepared_food": [
+    "bagel",
+    "hotdog"
+  ],
+  "fruit": [
+    "banana",
+    "Granny_Smith",
+    "strawberry"
+  ]
+}

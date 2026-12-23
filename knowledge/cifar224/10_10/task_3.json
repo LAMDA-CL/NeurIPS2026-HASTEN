@@ -1,0 +1,65 @@
+{
+  "entity": [
+    "organism",
+    "artifact",
+    "natural_feature"
+  ],
+  "organism": [
+    "animal",
+    "plant"
+  ],
+  "animal": [
+    "lion",
+    "bear",
+    "snail",
+    "camel",
+    "mouse",
+    "lobster",
+    "snake",
+    "shrew",
+    "otter",
+    "aquarium fish",
+    "bee",
+    "lizard",
+    "squirrel",
+    "rabbit",
+    "kangaroo",
+    "cattle",
+    "crab"
+  ],
+  "plant": [
+    "tulip",
+    "pine tree",
+    "palm tree",
+    "rose",
+    "sunflower",
+    "sweet pepper",
+    "orange"
+  ],
+  "artifact": [
+    "vehicle",
+    "furniture",
+    "can",
+    "skyscraper",
+    "lamp",
+    "road",
+    "castle",
+    "cup",
+    "bottle"
+  ],
+  "vehicle": [
+    "tractor",
+    "bicycle",
+    "bus",
+    "train",
+    "streetcar",
+    "pickup truck",
+    "tank"
+  ],
+  "furniture": [
+    "table"
+  ],
+  "natural_feature": [
+    "cloud"
+  ]
+}

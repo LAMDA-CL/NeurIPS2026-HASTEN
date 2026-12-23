@@ -1,0 +1,109 @@
+{
+  "entity": [
+    "bird"
+  ],
+  "bird": [
+    "tern",
+    "warbler",
+    "wren",
+    "albatross",
+    "oriole",
+    "cormorant",
+    "swallow",
+    "grosbeak",
+    "sparrow",
+    "jay",
+    "merganser",
+    "woodpecker",
+    "Frigatebird",
+    "Western Wood Pewee",
+    "Glaucous winged Gull",
+    "White necked Raven",
+    "Parakeet Auklet",
+    "Cardinal",
+    "Long tailed Jaeger",
+    "Rusty Blackbird",
+    "Brown Creeper",
+    "Pacific Loon",
+    "Western Meadowlark",
+    "American Pipit",
+    "Nighthawk",
+    "Pied billed Grebe",
+    "kingfisher",
+    "pelican",
+    "Crested Auklet",
+    "Whip poor Will",
+    "Rufous Hummingbird",
+    "Yellow billed Cuckoo",
+    "Spotted Catbird",
+    "Yellow bellied Flycatcher",
+    "Red winged Blackbird",
+    "Acadian Flycatcher",
+    "Common Raven",
+    "Green tailed Towhee",
+    "Shiny Cowbird"
+  ],
+  "tern": [
+    "Black Tern"
+  ],
+  "warbler": [
+    "Louisiana Waterthrush",
+    "Ovenbird",
+    "Magnolia Warbler",
+    "Pine Warbler",
+    "Palm Warbler",
+    "Black throated Blue Warbler",
+    "Prairie Warbler",
+    "Nashville Warbler",
+    "Tennessee Warbler",
+    "Yellow Warbler",
+    "Yellow breasted Chat"
+  ],
+  "wren": [
+    "Rock Wren"
+  ],
+  "albatross": [
+    "Sooty Albatross",
+    "Black footed Albatross",
+    "Laysan Albatross"
+  ],
+  "oriole": [
+    "Baltimore Oriole"
+  ],
+  "cormorant": [
+    "Red faced Cormorant"
+  ],
+  "swallow": [
+    "Barn Swallow",
+    "Cliff Swallow"
+  ],
+  "grosbeak": [
+    "Evening Grosbeak"
+  ],
+  "sparrow": [
+    "White crowned Sparrow",
+    "Baird Sparrow",
+    "Clay colored Sparrow",
+    "Field Sparrow"
+  ],
+  "jay": [
+    "Blue Jay"
+  ],
+  "merganser": [
+    "Hooded Merganser"
+  ],
+  "woodpecker": [
+    "Downy Woodpecker",
+    "Northern Flicker",
+    "Pileated Woodpecker",
+    "Red bellied Woodpecker"
+  ],
+  "kingfisher": [
+    "Green Kingfisher",
+    "Pied Kingfisher"
+  ],
+  "pelican": [
+    "White Pelican",
+    "Brown Pelican"
+  ]
+}

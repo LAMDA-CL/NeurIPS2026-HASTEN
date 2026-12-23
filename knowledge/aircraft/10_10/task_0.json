@@ -1,0 +1,35 @@
+{
+  "entity": [
+    "aircraft"
+  ],
+  "aircraft": [
+    "airplane"
+  ],
+  "airplane": [
+    "general_aviation_aircraft",
+    "commercial_airliner"
+  ],
+  "general_aviation_aircraft": [
+    "Falcon 2000",
+    "Model B200"
+  ],
+  "commercial_airliner": [
+    "narrow_body_airliner",
+    "wide_body_airliner",
+    "regional_airliner"
+  ],
+  "narrow_body_airliner": [
+    "DC-9-30",
+    "737-800",
+    "A318"
+  ],
+  "wide_body_airliner": [
+    "L-1011"
+  ],
+  "regional_airliner": [
+    "Fokker 70",
+    "Fokker 100",
+    "ERJ 135",
+    "E-190"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "entity": [
+    "organism",
+    "artifact",
+    "natural_feature"
+  ],
+  "organism": [
+    "animal",
+    "plant"
+  ],
+  "animal": [
+    "snake",
+    "shrew",
+    "rabbit"
+  ],
+  "plant": [
+    "palm tree"
+  ],
+  "artifact": [
+    "vehicle",
+    "furniture",
+    "skyscraper",
+    "road"
+  ],
+  "vehicle": [
+    "bicycle",
+    "train"
+  ],
+  "furniture": [
+    "table"
+  ],
+  "natural_feature": [
+    "cloud"
+  ]
+}

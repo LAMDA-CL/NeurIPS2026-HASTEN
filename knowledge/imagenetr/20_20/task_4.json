@@ -1,0 +1,194 @@
+{
+  "entity": [
+    "physical_entity"
+  ],
+  "physical_entity": [
+    "organism",
+    "artifact",
+    "food"
+  ],
+  "organism": [
+    "animal"
+  ],
+  "animal": [
+    "vertebrate",
+    "invertebrate"
+  ],
+  "vertebrate": [
+    "fish",
+    "reptile",
+    "bird",
+    "mammal",
+    "tree_frog",
+    "newt",
+    "axolotl"
+  ],
+  "fish": [
+    "cartilaginous_fish",
+    "goldfish",
+    "eel"
+  ],
+  "cartilaginous_fish": [
+    "hammerhead",
+    "stingray",
+    "great_white_shark"
+  ],
+  "reptile": [
+    "cobra"
+  ],
+  "bird": [
+    "duck",
+    "goldfinch",
+    "bald_eagle",
+    "hen",
+    "american_egret",
+    "vulture",
+    "peacock"
+  ],
+  "mammal": [
+    "primate",
+    "carnivore",
+    "rodent",
+    "skunk",
+    "bison",
+    "hippopotamus",
+    "grey_whale",
+    "llama",
+    "gazelle",
+    "killer_whale",
+    "koala"
+  ],
+  "primate": [
+    "baboon",
+    "orangutan",
+    "gorilla",
+    "baseball_player",
+    "gibbon"
+  ],
+  "carnivore": [
+    "felid",
+    "canid",
+    "hyena",
+    "meerkat",
+    "polar_bear"
+  ],
+  "felid": [
+    "tabby_cat"
+  ],
+  "canid": [
+    "domestic_dog"
+  ],
+  "domestic_dog": [
+    "bloodhound",
+    "border_collie",
+    "french_bulldog",
+    "labrador_retriever",
+    "afghan_hound",
+    "collie",
+    "dalmatian",
+    "pembroke_welsh_corgi",
+    "german_shepherd_dog",
+    "scottish_terrier",
+    "golden_retriever",
+    "pomeranian",
+    "rottweiler",
+    "italian_greyhound",
+    "standard_poodle",
+    "chow_chow",
+    "beagle"
+  ],
+  "rodent": [
+    "guinea_pig",
+    "porcupine",
+    "fox_squirrel"
+  ],
+  "invertebrate": [
+    "insect",
+    "scorpion",
+    "jellyfish",
+    "tarantula",
+    "snail"
+  ],
+  "insect": [
+    "monarch_butterfly",
+    "cockroach",
+    "dragonfly",
+    "ladybug"
+  ],
+  "artifact": [
+    "tool",
+    "container",
+    "vehicle",
+    "musical_instrument",
+    "optical_device",
+    "protective_equipment",
+    "carousel",
+    "cowboy_hat",
+    "barn",
+    "tennis_ball",
+    "basketball"
+  ],
+  "tool": [
+    "cutting_tool",
+    "hammer"
+  ],
+  "cutting_tool": [
+    "hatchet",
+    "lawn_mower"
+  ],
+  "container": [
+    "vase",
+    "bathtub",
+    "bucket"
+  ],
+  "vehicle": [
+    "submarine",
+    "fire_engine",
+    "military_aircraft",
+    "tank",
+    "tractor",
+    "missile"
+  ],
+  "musical_instrument": [
+    "brass_instrument",
+    "woodwind_instrument",
+    "electric_guitar",
+    "violin",
+    "accordion",
+    "harmonica"
+  ],
+  "brass_instrument": [
+    "trombone"
+  ],
+  "woodwind_instrument": [
+    "flute",
+    "saxophone"
+  ],
+  "optical_device": [
+    "binoculars"
+  ],
+  "protective_equipment": [
+    "parachute",
+    "lab_coat"
+  ],
+  "food": [
+    "prepared_food",
+    "fruit",
+    "broccoli"
+  ],
+  "prepared_food": [
+    "burrito",
+    "bagel",
+    "cheeseburger",
+    "hotdog"
+  ],
+  "fruit": [
+    "banana",
+    "pomegranate",
+    "Granny_Smith",
+    "lemon",
+    "acorn",
+    "pineapple",
+    "strawberry"
+  ]
+}

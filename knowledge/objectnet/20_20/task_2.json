@@ -1,0 +1,124 @@
+{
+  "entity": [
+    "physical_object"
+  ],
+  "physical_object": [
+    "material",
+    "biological_item",
+    "tool",
+    "container",
+    "clothing",
+    "hardware",
+    "kitchenware",
+    "household_item",
+    "eating_utensil"
+  ],
+  "material": [
+    "cork"
+  ],
+  "biological_item": [
+    "food",
+    "leaf"
+  ],
+  "food": [
+    "egg",
+    "coffee beans",
+    "chocolate",
+    "banana",
+    "orange"
+  ],
+  "tool": [
+    "kitchen_tool",
+    "personal_care_tool",
+    "pencil",
+    "baseball bat",
+    "drill",
+    "paintbrush"
+  ],
+  "kitchen_tool": [
+    "can opener",
+    "peeler"
+  ],
+  "personal_care_tool": [
+    "nail clippers",
+    "deodorant",
+    "makeup brush"
+  ],
+  "container": [
+    "bag",
+    "drinkware",
+    "paint can",
+    "floss container",
+    "contact lens case",
+    "pill bottle",
+    "binder closed"
+  ],
+  "bag": [
+    "backpack",
+    "briefcase"
+  ],
+  "drinkware": [
+    "pitcher"
+  ],
+  "clothing": [
+    "upper_body_clothing",
+    "legwear",
+    "clothing_accessory",
+    "dress",
+    "bathrobe"
+  ],
+  "upper_body_clothing": [
+    "blouse"
+  ],
+  "legwear": [
+    "boots"
+  ],
+  "clothing_accessory": [
+    "hairclip",
+    "eyeglasses",
+    "bracelet",
+    "brooch",
+    "hat"
+  ],
+  "hardware": [
+    "extension cable",
+    "battery",
+    "padlock",
+    "bike pump"
+  ],
+  "kitchenware": [
+    "frying pan",
+    "paper plates"
+  ],
+  "household_item": [
+    "lighting_device",
+    "laundry_item",
+    "figurine or statue",
+    "laptop open",
+    "notebook",
+    "air freshener",
+    "keyboard",
+    "bicycle",
+    "dvd player",
+    "chair",
+    "drawer open",
+    "alarm clock",
+    "fan",
+    "photograph printed",
+    "playing cards",
+    "calendar",
+    "bookend"
+  ],
+  "lighting_device": [
+    "light bulb",
+    "flashlight"
+  ],
+  "laundry_item": [
+    "drying rack for clothes",
+    "hand towel or rag"
+  ],
+  "eating_utensil": [
+    "drinking straw",
+    "fork"
+  ]
+}

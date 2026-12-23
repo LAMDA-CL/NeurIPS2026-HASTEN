@@ -1,0 +1,23 @@
+{
+  "entity": [
+    "prepared_food"
+  ],
+  "prepared_food": [
+    "savory_dish",
+    "dessert"
+  ],
+  "savory_dish": [
+    "huevos rancheros",
+    "poutine",
+    "peking duck",
+    "pizza",
+    "spaghetti bolognese",
+    "risotto",
+    "onion rings",
+    "mussels"
+  ],
+  "dessert": [
+    "bread pudding",
+    "churros"
+  ]
+}

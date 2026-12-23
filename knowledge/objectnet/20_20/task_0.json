@@ -1,0 +1,63 @@
+{
+  "entity": [
+    "physical_object"
+  ],
+  "physical_object": [
+    "material",
+    "biological_item",
+    "tool",
+    "container",
+    "clothing",
+    "hardware",
+    "household_item"
+  ],
+  "material": [
+    "cork"
+  ],
+  "biological_item": [
+    "food",
+    "leaf"
+  ],
+  "food": [
+    "orange"
+  ],
+  "tool": [
+    "personal_care_tool",
+    "pencil",
+    "paintbrush"
+  ],
+  "personal_care_tool": [
+    "nail clippers"
+  ],
+  "container": [
+    "drinkware",
+    "contact lens case",
+    "pill bottle"
+  ],
+  "drinkware": [
+    "pitcher"
+  ],
+  "clothing": [
+    "legwear",
+    "clothing_accessory",
+    "bathrobe"
+  ],
+  "legwear": [
+    "boots"
+  ],
+  "clothing_accessory": [
+    "eyeglasses"
+  ],
+  "hardware": [
+    "battery"
+  ],
+  "household_item": [
+    "figurine or statue",
+    "notebook",
+    "bicycle",
+    "chair",
+    "photograph printed",
+    "calendar",
+    "bookend"
+  ]
+}
