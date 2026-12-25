@@ -26,7 +26,7 @@ def _train(args):
     )
     if not os.path.exists(logs_name):
         os.makedirs(logs_name)
-    logfilename = "logs/{}/{}/{}/{}/seed:{}_{}_model:{}".format(
+    logfilename = "logs/{}/{}/{}/{}/seed-{}_{}_model-{}".format(
         args["model_name"],
         args["dataset"],
         init_cls,
