@@ -536,23 +536,12 @@ class Learner(BaseLearner):
         for i, (_, inputs, targets) in enumerate(loader):
             inputs = inputs.to(self._device)
             with torch.no_grad():
-                transf_image_features = self._network.model.encode_image(inputs)
-                transf_image_features = self._network.Image_encode(
-                    transf_image_features
-                )
+                raw_image_features = self._network.model.encode_image(inputs)
+                transf_image_features = self._network.Image_encode(raw_image_features)
                 transf_text_features = text_features
                 if epoch == self.args["tuned_epoch"] - 1:
-                    transf_image_features_raw_ = self._network.visual_forward_(inputs)
                     transf_image_features_raw = (
-                        transf_image_features_raw_ @ self._network.visual_proj
-                    )
-                    transf_image_features_raw_ = (
-                        transf_image_features_raw_
-                        / transf_image_features_raw_.norm(dim=-1, keepdim=True)
-                    )
-                    transf_image_features_raw = (
-                        transf_image_features_raw
-                        / transf_image_features_raw.norm(dim=-1, keepdim=True)
+                        raw_image_features / raw_image_features.norm(dim=-1, keepdim=True)
                     )
                     transf_image_features = self._network.trans_hyper(
                         transf_image_features
@@ -609,22 +598,11 @@ class Learner(BaseLearner):
         for _, (idx, inputs, targets) in enumerate(loader):
             inputs = inputs.to(self._device)
             with torch.no_grad():
-                transf_image_features = self._network.model.encode_image(inputs)
-                transf_image_features = self._network.Image_encode(
-                    transf_image_features
-                )
+                raw_image_features = self._network.model.encode_image(inputs)
+                transf_image_features = self._network.Image_encode(raw_image_features)
                 transf_image_features = self._network.trans_hyper(transf_image_features)
-                transf_image_features_raw_ = self._network.visual_forward_(inputs)
                 transf_image_features_raw = (
-                    transf_image_features_raw_ @ self._network.visual_proj
-                )
-                transf_image_features_raw_ = (
-                    transf_image_features_raw_
-                    / transf_image_features_raw_.norm(dim=-1, keepdim=True)
-                )
-                transf_image_features_raw = (
-                    transf_image_features_raw
-                    / transf_image_features_raw.norm(dim=-1, keepdim=True)
+                    raw_image_features / raw_image_features.norm(dim=-1, keepdim=True)
                 )
                 outputs = -L.pairwise_dist(
                     transf_image_features,
