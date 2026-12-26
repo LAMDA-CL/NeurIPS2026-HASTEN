@@ -87,7 +87,7 @@ data/
 
 ## 💡 Running scripts
 
-To prepare your JSON files, refer to the settings in the `exps` folder and run the following command. All main experiments from the paper are already provided in the `exps` folder, you can simply execute them to reproduce the results found in the `logs` folder.
+To prepare your JSON files, refer to the settings in the `exps` folder and run the following command. All main experiments from the paper are already provided in the `exps` folder, you can simply execute them to reproduce the results found in the [published training logs](logs/README.md). The log filenames are Windows-compatible; the log index also contains commit-pinned links to the original filenames.
 
 ```
 python main.py --config ./exps/hasten/[configname].json
